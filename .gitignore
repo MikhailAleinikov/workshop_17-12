@@ -37,24 +37,3 @@ htmlcov/
 .idea/
 .DS_Store
 Thumbs.db
-
-# Data
-data/
-*.csv
-*.tsv
-*.xlsx
-*.xls
-*.parquet
-*.feather
-*.h5
-*.hdf5
-*.pkl
-*.pickle
-*.json.gz
-*.zip
-*.gz
-
-# Keep the data folder structure, not its contents
-data/**
-!data/**/
-!data/**/.gitkeep
