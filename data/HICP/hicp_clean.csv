@@ -1,0 +1,1451 @@
+geo,country,coicop,category,year,index,rate
+AT,Austria,CP01,Food and non-alcoholic beverages,2016,70.69,0.7
+AT,Austria,CP01,Food and non-alcoholic beverages,2017,72.34,2.3
+AT,Austria,CP01,Food and non-alcoholic beverages,2018,73.42,1.5
+AT,Austria,CP01,Food and non-alcoholic beverages,2019,74.23,1.1
+AT,Austria,CP01,Food and non-alcoholic beverages,2020,75.95,2.3
+AT,Austria,CP01,Food and non-alcoholic beverages,2021,76.48,0.7
+AT,Austria,CP01,Food and non-alcoholic beverages,2022,84.68,10.7
+AT,Austria,CP01,Food and non-alcoholic beverages,2023,94.01,11.0
+AT,Austria,CP01,Food and non-alcoholic beverages,2024,96.54,2.7
+AT,Austria,CP01,Food and non-alcoholic beverages,2025,100.0,3.6
+AT,Austria,CP011,Food,2016,71.54,0.6
+AT,Austria,CP011,Food,2017,73.18,2.3
+AT,Austria,CP011,Food,2018,74.26,1.5
+AT,Austria,CP011,Food,2019,75.19,1.3
+AT,Austria,CP011,Food,2020,76.97,2.4
+AT,Austria,CP011,Food,2021,77.51,0.7
+AT,Austria,CP011,Food,2022,85.77,10.7
+AT,Austria,CP011,Food,2023,95.03,10.8
+AT,Austria,CP011,Food,2024,97.12,2.2
+AT,Austria,CP011,Food,2025,100.0,3.0
+AT,Austria,CP0111,Cereals and cereal products (ND),2016,70.41,1.4
+AT,Austria,CP0111,Cereals and cereal products (ND),2017,71.66,1.8
+AT,Austria,CP0111,Cereals and cereal products (ND),2018,73.05,1.9
+AT,Austria,CP0111,Cereals and cereal products (ND),2019,74.4,1.9
+AT,Austria,CP0111,Cereals and cereal products (ND),2020,75.57,1.6
+AT,Austria,CP0111,Cereals and cereal products (ND),2021,76.47,1.2
+AT,Austria,CP0111,Cereals and cereal products (ND),2022,84.91,11.0
+AT,Austria,CP0111,Cereals and cereal products (ND),2023,95.5,12.5
+AT,Austria,CP0111,Cereals and cereal products (ND),2024,97.84,2.5
+AT,Austria,CP0111,Cereals and cereal products (ND),2025,100.0,2.2
+AT,Austria,CP01111,Cereals (ND),2016,70.79,-4.8
+AT,Austria,CP01111,Cereals (ND),2017,72.2,2.0
+AT,Austria,CP01111,Cereals (ND),2018,72.77,0.8
+AT,Austria,CP01111,Cereals (ND),2019,74.62,2.5
+AT,Austria,CP01111,Cereals (ND),2020,77.43,3.8
+AT,Austria,CP01111,Cereals (ND),2021,76.32,-1.4
+AT,Austria,CP01111,Cereals (ND),2022,80.73,5.8
+AT,Austria,CP01111,Cereals (ND),2023,94.52,17.1
+AT,Austria,CP01111,Cereals (ND),2024,97.86,3.5
+AT,Austria,CP01111,Cereals (ND),2025,100.0,2.2
+AT,Austria,TOTAL,Total,2016,72.64,1.0
+AT,Austria,TOTAL,Total,2017,74.26,2.2
+AT,Austria,TOTAL,Total,2018,75.83,2.1
+AT,Austria,TOTAL,Total,2019,76.96,1.5
+AT,Austria,TOTAL,Total,2020,78.03,1.4
+AT,Austria,TOTAL,Total,2021,80.18,2.8
+AT,Austria,TOTAL,Total,2022,87.09,8.6
+AT,Austria,TOTAL,Total,2023,93.81,7.7
+AT,Austria,TOTAL,Total,2024,96.55,2.9
+AT,Austria,TOTAL,Total,2025,100.0,3.6
+BE,Belgium,CP01,Food and non-alcoholic beverages,2016,72.69,2.0
+BE,Belgium,CP01,Food and non-alcoholic beverages,2017,73.25,0.8
+BE,Belgium,CP01,Food and non-alcoholic beverages,2018,74.77,2.1
+BE,Belgium,CP01,Food and non-alcoholic beverages,2019,75.23,0.6
+BE,Belgium,CP01,Food and non-alcoholic beverages,2020,77.23,2.7
+BE,Belgium,CP01,Food and non-alcoholic beverages,2021,76.87,-0.5
+BE,Belgium,CP01,Food and non-alcoholic beverages,2022,83.8,9.0
+BE,Belgium,CP01,Food and non-alcoholic beverages,2023,95.36,13.8
+BE,Belgium,CP01,Food and non-alcoholic beverages,2024,97.34,2.1
+BE,Belgium,CP01,Food and non-alcoholic beverages,2025,100.0,2.7
+BE,Belgium,CP011,Food,2016,72.4,1.9
+BE,Belgium,CP011,Food,2017,72.92,0.7
+BE,Belgium,CP011,Food,2018,74.37,2.0
+BE,Belgium,CP011,Food,2019,74.88,0.7
+BE,Belgium,CP011,Food,2020,76.96,2.8
+BE,Belgium,CP011,Food,2021,76.63,-0.4
+BE,Belgium,CP011,Food,2022,83.63,9.1
+BE,Belgium,CP011,Food,2023,95.44,14.1
+BE,Belgium,CP011,Food,2024,97.46,2.1
+BE,Belgium,CP011,Food,2025,100.0,2.6
+BE,Belgium,CP0111,Cereals and cereal products (ND),2016,71.64,1.3
+BE,Belgium,CP0111,Cereals and cereal products (ND),2017,72.42,1.1
+BE,Belgium,CP0111,Cereals and cereal products (ND),2018,73.69,1.7
+BE,Belgium,CP0111,Cereals and cereal products (ND),2019,74.6,1.2
+BE,Belgium,CP0111,Cereals and cereal products (ND),2020,75.43,1.1
+BE,Belgium,CP0111,Cereals and cereal products (ND),2021,75.91,0.6
+BE,Belgium,CP0111,Cereals and cereal products (ND),2022,84.12,10.8
+BE,Belgium,CP0111,Cereals and cereal products (ND),2023,95.82,13.9
+BE,Belgium,CP0111,Cereals and cereal products (ND),2024,97.57,1.8
+BE,Belgium,CP0111,Cereals and cereal products (ND),2025,100.0,2.5
+BE,Belgium,CP01111,Cereals (ND),2016,73.62,3.5
+BE,Belgium,CP01111,Cereals (ND),2017,73.27,-0.5
+BE,Belgium,CP01111,Cereals (ND),2018,74.19,1.3
+BE,Belgium,CP01111,Cereals (ND),2019,73.92,-0.4
+BE,Belgium,CP01111,Cereals (ND),2020,75.31,1.9
+BE,Belgium,CP01111,Cereals (ND),2021,75.98,0.9
+BE,Belgium,CP01111,Cereals (ND),2022,82.19,8.2
+BE,Belgium,CP01111,Cereals (ND),2023,97.13,18.2
+BE,Belgium,CP01111,Cereals (ND),2024,99.24,2.2
+BE,Belgium,CP01111,Cereals (ND),2025,100.0,0.8
+BE,Belgium,TOTAL,Total,2016,75.11,1.8
+BE,Belgium,TOTAL,Total,2017,76.78,2.2
+BE,Belgium,TOTAL,Total,2018,78.55,2.3
+BE,Belgium,TOTAL,Total,2019,79.54,1.3
+BE,Belgium,TOTAL,Total,2020,79.88,0.4
+BE,Belgium,TOTAL,Total,2021,82.45,3.2
+BE,Belgium,TOTAL,Total,2022,90.97,10.3
+BE,Belgium,TOTAL,Total,2023,93.05,2.3
+BE,Belgium,TOTAL,Total,2024,97.06,4.3
+BE,Belgium,TOTAL,Total,2025,100.0,3.0
+BG,Bulgaria,CP01,Food and non-alcoholic beverages,2016,55.41,0.0
+BG,Bulgaria,CP01,Food and non-alcoholic beverages,2017,57.39,3.6
+BG,Bulgaria,CP01,Food and non-alcoholic beverages,2018,58.42,1.8
+BG,Bulgaria,CP01,Food and non-alcoholic beverages,2019,61.29,4.9
+BG,Bulgaria,CP01,Food and non-alcoholic beverages,2020,64.39,5.1
+BG,Bulgaria,CP01,Food and non-alcoholic beverages,2021,66.14,2.7
+BG,Bulgaria,CP01,Food and non-alcoholic beverages,2022,80.43,21.6
+BG,Bulgaria,CP01,Food and non-alcoholic beverages,2023,91.73,14.0
+BG,Bulgaria,CP01,Food and non-alcoholic beverages,2024,94.28,2.8
+BG,Bulgaria,CP01,Food and non-alcoholic beverages,2025,100.0,6.1
+BG,Bulgaria,CP011,Food,2016,54.8,-0.2
+BG,Bulgaria,CP011,Food,2017,56.83,3.7
+BG,Bulgaria,CP011,Food,2018,57.91,1.9
+BG,Bulgaria,CP011,Food,2019,60.99,5.3
+BG,Bulgaria,CP011,Food,2020,64.3,5.4
+BG,Bulgaria,CP011,Food,2021,66.16,2.9
+BG,Bulgaria,CP011,Food,2022,81.01,22.4
+BG,Bulgaria,CP011,Food,2023,92.48,14.2
+BG,Bulgaria,CP011,Food,2024,94.76,2.5
+BG,Bulgaria,CP011,Food,2025,100.0,5.5
+BG,Bulgaria,CP0111,Cereals and cereal products (ND),2016,49.52,-0.2
+BG,Bulgaria,CP0111,Cereals and cereal products (ND),2017,50.22,1.4
+BG,Bulgaria,CP0111,Cereals and cereal products (ND),2018,53.0,5.5
+BG,Bulgaria,CP0111,Cereals and cereal products (ND),2019,57.94,9.3
+BG,Bulgaria,CP0111,Cereals and cereal products (ND),2020,60.04,3.6
+BG,Bulgaria,CP0111,Cereals and cereal products (ND),2021,64.83,8.0
+BG,Bulgaria,CP0111,Cereals and cereal products (ND),2022,81.02,25.0
+BG,Bulgaria,CP0111,Cereals and cereal products (ND),2023,88.77,9.6
+BG,Bulgaria,CP0111,Cereals and cereal products (ND),2024,90.69,2.2
+BG,Bulgaria,CP0111,Cereals and cereal products (ND),2025,100.0,10.3
+BG,Bulgaria,CP01111,Cereals (ND),2016,60.8,-2.8
+BG,Bulgaria,CP01111,Cereals (ND),2017,60.19,-1.0
+BG,Bulgaria,CP01111,Cereals (ND),2018,60.66,0.8
+BG,Bulgaria,CP01111,Cereals (ND),2019,63.0,3.8
+BG,Bulgaria,CP01111,Cereals (ND),2020,69.59,10.5
+BG,Bulgaria,CP01111,Cereals (ND),2021,73.33,5.4
+BG,Bulgaria,CP01111,Cereals (ND),2022,84.51,15.2
+BG,Bulgaria,CP01111,Cereals (ND),2023,95.93,13.5
+BG,Bulgaria,CP01111,Cereals (ND),2024,98.57,2.8
+BG,Bulgaria,CP01111,Cereals (ND),2025,100.0,1.5
+BG,Bulgaria,TOTAL,Total,2016,69.25,-1.3
+BG,Bulgaria,TOTAL,Total,2017,70.07,1.2
+BG,Bulgaria,TOTAL,Total,2018,71.92,2.6
+BG,Bulgaria,TOTAL,Total,2019,73.68,2.5
+BG,Bulgaria,TOTAL,Total,2020,74.58,1.2
+BG,Bulgaria,TOTAL,Total,2021,76.7,2.8
+BG,Bulgaria,TOTAL,Total,2022,86.68,13.0
+BG,Bulgaria,TOTAL,Total,2023,94.14,8.6
+BG,Bulgaria,TOTAL,Total,2024,96.58,2.6
+BG,Bulgaria,TOTAL,Total,2025,100.0,3.5
+CY,Cyprus,CP01,Food and non-alcoholic beverages,2016,79.14,0.0
+CY,Cyprus,CP01,Food and non-alcoholic beverages,2017,78.93,-0.3
+CY,Cyprus,CP01,Food and non-alcoholic beverages,2018,79.87,1.2
+CY,Cyprus,CP01,Food and non-alcoholic beverages,2019,80.43,0.7
+CY,Cyprus,CP01,Food and non-alcoholic beverages,2020,81.47,1.3
+CY,Cyprus,CP01,Food and non-alcoholic beverages,2021,81.47,0.0
+CY,Cyprus,CP01,Food and non-alcoholic beverages,2022,89.45,9.8
+CY,Cyprus,CP01,Food and non-alcoholic beverages,2023,96.62,8.0
+CY,Cyprus,CP01,Food and non-alcoholic beverages,2024,99.75,3.2
+CY,Cyprus,CP01,Food and non-alcoholic beverages,2025,100.0,0.2
+CY,Cyprus,CP011,Food,2016,79.21,0.1
+CY,Cyprus,CP011,Food,2017,79.14,-0.1
+CY,Cyprus,CP011,Food,2018,80.09,1.2
+CY,Cyprus,CP011,Food,2019,80.86,1.0
+CY,Cyprus,CP011,Food,2020,82.01,1.4
+CY,Cyprus,CP011,Food,2021,82.01,0.0
+CY,Cyprus,CP011,Food,2022,90.03,9.8
+CY,Cyprus,CP011,Food,2023,96.86,7.6
+CY,Cyprus,CP011,Food,2024,99.97,3.2
+CY,Cyprus,CP011,Food,2025,100.0,0.0
+CY,Cyprus,CP0111,Cereals and cereal products (ND),2016,82.53,-0.4
+CY,Cyprus,CP0111,Cereals and cereal products (ND),2017,81.9,-0.8
+CY,Cyprus,CP0111,Cereals and cereal products (ND),2018,82.44,0.7
+CY,Cyprus,CP0111,Cereals and cereal products (ND),2019,82.36,-0.1
+CY,Cyprus,CP0111,Cereals and cereal products (ND),2020,83.01,0.8
+CY,Cyprus,CP0111,Cereals and cereal products (ND),2021,83.63,0.7
+CY,Cyprus,CP0111,Cereals and cereal products (ND),2022,92.53,10.6
+CY,Cyprus,CP0111,Cereals and cereal products (ND),2023,98.15,6.1
+CY,Cyprus,CP0111,Cereals and cereal products (ND),2024,100.44,2.3
+CY,Cyprus,CP0111,Cereals and cereal products (ND),2025,100.0,-0.4
+CY,Cyprus,CP01111,Cereals (ND),2016,87.31,
+CY,Cyprus,CP01111,Cereals (ND),2017,84.62,-3.1
+CY,Cyprus,CP01111,Cereals (ND),2018,84.17,-0.5
+CY,Cyprus,CP01111,Cereals (ND),2019,82.83,-1.6
+CY,Cyprus,CP01111,Cereals (ND),2020,83.53,0.8
+CY,Cyprus,CP01111,Cereals (ND),2021,83.62,0.1
+CY,Cyprus,CP01111,Cereals (ND),2022,93.51,11.8
+CY,Cyprus,CP01111,Cereals (ND),2023,103.55,10.7
+CY,Cyprus,CP01111,Cereals (ND),2024,106.99,3.3
+CY,Cyprus,CP01111,Cereals (ND),2025,100.0,-6.5
+CY,Cyprus,TOTAL,Total,2016,83.67,-1.2
+CY,Cyprus,TOTAL,Total,2017,84.23,0.7
+CY,Cyprus,TOTAL,Total,2018,84.9,0.8
+CY,Cyprus,TOTAL,Total,2019,85.37,0.5
+CY,Cyprus,TOTAL,Total,2020,84.42,-1.1
+CY,Cyprus,TOTAL,Total,2021,86.33,2.3
+CY,Cyprus,TOTAL,Total,2022,93.32,8.1
+CY,Cyprus,TOTAL,Total,2023,96.99,3.9
+CY,Cyprus,TOTAL,Total,2024,99.18,2.3
+CY,Cyprus,TOTAL,Total,2025,100.0,0.8
+CZ,Czechia,CP01,Food and non-alcoholic beverages,2016,64.82,-0.8
+CZ,Czechia,CP01,Food and non-alcoholic beverages,2017,68.41,5.5
+CZ,Czechia,CP01,Food and non-alcoholic beverages,2018,69.16,1.1
+CZ,Czechia,CP01,Food and non-alcoholic beverages,2019,71.02,2.7
+CZ,Czechia,CP01,Food and non-alcoholic beverages,2020,74.35,4.7
+CZ,Czechia,CP01,Food and non-alcoholic beverages,2021,75.0,0.9
+CZ,Czechia,CP01,Food and non-alcoholic beverages,2022,87.73,17.0
+CZ,Czechia,CP01,Food and non-alcoholic beverages,2023,98.11,11.8
+CZ,Czechia,CP01,Food and non-alcoholic beverages,2024,95.87,-2.3
+CZ,Czechia,CP01,Food and non-alcoholic beverages,2025,100.0,4.3
+CZ,Czechia,CP011,Food,2016,64.42,-1.0
+CZ,Czechia,CP011,Food,2017,68.26,6.0
+CZ,Czechia,CP011,Food,2018,69.1,1.2
+CZ,Czechia,CP011,Food,2019,71.13,2.9
+CZ,Czechia,CP011,Food,2020,74.68,5.0
+CZ,Czechia,CP011,Food,2021,75.31,0.8
+CZ,Czechia,CP011,Food,2022,88.48,17.5
+CZ,Czechia,CP011,Food,2023,98.84,11.7
+CZ,Czechia,CP011,Food,2024,96.02,-2.9
+CZ,Czechia,CP011,Food,2025,100.0,4.1
+CZ,Czechia,CP0111,Cereals and cereal products (ND),2016,64.38,-0.1
+CZ,Czechia,CP0111,Cereals and cereal products (ND),2017,67.73,5.2
+CZ,Czechia,CP0111,Cereals and cereal products (ND),2018,67.97,0.4
+CZ,Czechia,CP0111,Cereals and cereal products (ND),2019,70.35,3.5
+CZ,Czechia,CP0111,Cereals and cereal products (ND),2020,71.9,2.2
+CZ,Czechia,CP0111,Cereals and cereal products (ND),2021,73.31,2.0
+CZ,Czechia,CP0111,Cereals and cereal products (ND),2022,89.17,21.6
+CZ,Czechia,CP0111,Cereals and cereal products (ND),2023,101.28,13.6
+CZ,Czechia,CP0111,Cereals and cereal products (ND),2024,97.71,-3.5
+CZ,Czechia,CP0111,Cereals and cereal products (ND),2025,100.0,2.3
+CZ,Czechia,CP01111,Cereals (ND),2016,69.49,1.1
+CZ,Czechia,CP01111,Cereals (ND),2017,69.81,0.4
+CZ,Czechia,CP01111,Cereals (ND),2018,69.06,-1.1
+CZ,Czechia,CP01111,Cereals (ND),2019,70.72,2.4
+CZ,Czechia,CP01111,Cereals (ND),2020,74.26,5.0
+CZ,Czechia,CP01111,Cereals (ND),2021,76.53,3.1
+CZ,Czechia,CP01111,Cereals (ND),2022,93.29,21.9
+CZ,Czechia,CP01111,Cereals (ND),2023,106.78,14.5
+CZ,Czechia,CP01111,Cereals (ND),2024,100.77,-5.6
+CZ,Czechia,CP01111,Cereals (ND),2025,100.0,-0.8
+CZ,Czechia,TOTAL,Total,2016,64.77,0.7
+CZ,Czechia,TOTAL,Total,2017,66.37,2.5
+CZ,Czechia,TOTAL,Total,2018,67.65,1.9
+CZ,Czechia,TOTAL,Total,2019,69.39,2.6
+CZ,Czechia,TOTAL,Total,2020,71.67,3.3
+CZ,Czechia,TOTAL,Total,2021,74.05,3.3
+CZ,Czechia,TOTAL,Total,2022,85.0,14.8
+CZ,Czechia,TOTAL,Total,2023,95.19,12.0
+CZ,Czechia,TOTAL,Total,2024,97.75,2.7
+CZ,Czechia,TOTAL,Total,2025,100.0,2.3
+DE,Germany,CP01,Food and non-alcoholic beverages,2016,66.84,0.9
+DE,Germany,CP01,Food and non-alcoholic beverages,2017,68.7,2.8
+DE,Germany,CP01,Food and non-alcoholic beverages,2018,70.31,2.3
+DE,Germany,CP01,Food and non-alcoholic beverages,2019,71.19,1.3
+DE,Germany,CP01,Food and non-alcoholic beverages,2020,72.82,2.3
+DE,Germany,CP01,Food and non-alcoholic beverages,2021,75.07,3.1
+DE,Germany,CP01,Food and non-alcoholic beverages,2022,84.52,12.6
+DE,Germany,CP01,Food and non-alcoholic beverages,2023,95.26,12.7
+DE,Germany,CP01,Food and non-alcoholic beverages,2024,97.49,2.3
+DE,Germany,CP01,Food and non-alcoholic beverages,2025,100.0,2.6
+DE,Germany,CP011,Food,2016,66.6,1.0
+DE,Germany,CP011,Food,2017,68.6,3.0
+DE,Germany,CP011,Food,2018,70.23,2.4
+DE,Germany,CP011,Food,2019,71.25,1.5
+DE,Germany,CP011,Food,2020,72.98,2.4
+DE,Germany,CP011,Food,2021,75.25,3.1
+DE,Germany,CP011,Food,2022,85.24,13.3
+DE,Germany,CP011,Food,2023,96.27,12.9
+DE,Germany,CP011,Food,2024,98.01,1.8
+DE,Germany,CP011,Food,2025,100.0,2.0
+DE,Germany,CP0111,Cereals and cereal products (ND),2016,67.34,0.7
+DE,Germany,CP0111,Cereals and cereal products (ND),2017,67.74,0.6
+DE,Germany,CP0111,Cereals and cereal products (ND),2018,68.84,1.6
+DE,Germany,CP0111,Cereals and cereal products (ND),2019,70.68,2.7
+DE,Germany,CP0111,Cereals and cereal products (ND),2020,71.43,1.1
+DE,Germany,CP0111,Cereals and cereal products (ND),2021,73.93,3.5
+DE,Germany,CP0111,Cereals and cereal products (ND),2022,84.07,13.7
+DE,Germany,CP0111,Cereals and cereal products (ND),2023,97.31,15.8
+DE,Germany,CP0111,Cereals and cereal products (ND),2024,99.04,1.8
+DE,Germany,CP0111,Cereals and cereal products (ND),2025,100.0,1.0
+DE,Germany,CP01111,Cereals (ND),2016,64.4,-0.7
+DE,Germany,CP01111,Cereals (ND),2017,65.13,1.1
+DE,Germany,CP01111,Cereals (ND),2018,66.82,2.6
+DE,Germany,CP01111,Cereals (ND),2019,69.85,4.5
+DE,Germany,CP01111,Cereals (ND),2020,70.81,1.4
+DE,Germany,CP01111,Cereals (ND),2021,72.83,2.8
+DE,Germany,CP01111,Cereals (ND),2022,82.53,13.3
+DE,Germany,CP01111,Cereals (ND),2023,96.46,16.9
+DE,Germany,CP01111,Cereals (ND),2024,98.05,1.7
+DE,Germany,CP01111,Cereals (ND),2025,100.0,2.0
+DE,Germany,TOTAL,Total,2016,76.07,0.4
+DE,Germany,TOTAL,Total,2017,77.38,1.7
+DE,Germany,TOTAL,Total,2018,78.86,1.9
+DE,Germany,TOTAL,Total,2019,79.95,1.4
+DE,Germany,TOTAL,Total,2020,80.24,0.4
+DE,Germany,TOTAL,Total,2021,82.81,3.2
+DE,Germany,TOTAL,Total,2022,89.99,8.7
+DE,Germany,TOTAL,Total,2023,95.41,6.0
+DE,Germany,TOTAL,Total,2024,97.79,2.5
+DE,Germany,TOTAL,Total,2025,100.0,2.3
+DK,Denmark,CP01,Food and non-alcoholic beverages,2016,73.47,0.1
+DK,Denmark,CP01,Food and non-alcoholic beverages,2017,75.54,2.8
+DK,Denmark,CP01,Food and non-alcoholic beverages,2018,75.57,0.0
+DK,Denmark,CP01,Food and non-alcoholic beverages,2019,76.62,1.4
+DK,Denmark,CP01,Food and non-alcoholic beverages,2020,77.11,0.6
+DK,Denmark,CP01,Food and non-alcoholic beverages,2021,77.54,0.6
+DK,Denmark,CP01,Food and non-alcoholic beverages,2022,86.47,11.5
+DK,Denmark,CP01,Food and non-alcoholic beverages,2023,93.73,8.4
+DK,Denmark,CP01,Food and non-alcoholic beverages,2024,95.36,1.7
+DK,Denmark,CP01,Food and non-alcoholic beverages,2025,100.0,4.9
+DK,Denmark,CP011,Food,2016,73.18,0.6
+DK,Denmark,CP011,Food,2017,75.2,2.8
+DK,Denmark,CP011,Food,2018,75.17,0.0
+DK,Denmark,CP011,Food,2019,76.44,1.7
+DK,Denmark,CP011,Food,2020,77.26,1.1
+DK,Denmark,CP011,Food,2021,77.7,0.6
+DK,Denmark,CP011,Food,2022,87.09,12.1
+DK,Denmark,CP011,Food,2023,94.34,8.3
+DK,Denmark,CP011,Food,2024,95.76,1.5
+DK,Denmark,CP011,Food,2025,100.0,4.4
+DK,Denmark,CP0111,Cereals and cereal products (ND),2016,74.8,0.9
+DK,Denmark,CP0111,Cereals and cereal products (ND),2017,75.87,1.4
+DK,Denmark,CP0111,Cereals and cereal products (ND),2018,75.57,-0.4
+DK,Denmark,CP0111,Cereals and cereal products (ND),2019,77.59,2.7
+DK,Denmark,CP0111,Cereals and cereal products (ND),2020,78.62,1.3
+DK,Denmark,CP0111,Cereals and cereal products (ND),2021,79.5,1.1
+DK,Denmark,CP0111,Cereals and cereal products (ND),2022,89.36,12.4
+DK,Denmark,CP0111,Cereals and cereal products (ND),2023,99.3,11.1
+DK,Denmark,CP0111,Cereals and cereal products (ND),2024,98.67,-0.6
+DK,Denmark,CP0111,Cereals and cereal products (ND),2025,100.0,1.3
+DK,Denmark,CP01111,Cereals (ND),2016,77.54,-3.1
+DK,Denmark,CP01111,Cereals (ND),2017,75.26,-2.9
+DK,Denmark,CP01111,Cereals (ND),2018,74.06,-1.6
+DK,Denmark,CP01111,Cereals (ND),2019,72.9,-1.6
+DK,Denmark,CP01111,Cereals (ND),2020,74.54,2.2
+DK,Denmark,CP01111,Cereals (ND),2021,73.09,-1.9
+DK,Denmark,CP01111,Cereals (ND),2022,76.54,4.7
+DK,Denmark,CP01111,Cereals (ND),2023,87.55,14.4
+DK,Denmark,CP01111,Cereals (ND),2024,94.69,8.2
+DK,Denmark,CP01111,Cereals (ND),2025,100.0,5.6
+DK,Denmark,TOTAL,Total,2016,82.44,0.0
+DK,Denmark,TOTAL,Total,2017,83.32,1.1
+DK,Denmark,TOTAL,Total,2018,83.9,0.7
+DK,Denmark,TOTAL,Total,2019,84.51,0.7
+DK,Denmark,TOTAL,Total,2020,84.8,0.3
+DK,Denmark,TOTAL,Total,2021,86.43,1.9
+DK,Denmark,TOTAL,Total,2022,93.82,8.6
+DK,Denmark,TOTAL,Total,2023,96.97,3.4
+DK,Denmark,TOTAL,Total,2024,98.19,1.3
+DK,Denmark,TOTAL,Total,2025,100.0,1.8
+EE,Estonia,CP01,Food and non-alcoholic beverages,2016,56.14,0.2
+EE,Estonia,CP01,Food and non-alcoholic beverages,2017,59.31,5.6
+EE,Estonia,CP01,Food and non-alcoholic beverages,2018,61.17,3.1
+EE,Estonia,CP01,Food and non-alcoholic beverages,2019,63.01,3.0
+EE,Estonia,CP01,Food and non-alcoholic beverages,2020,64.27,2.0
+EE,Estonia,CP01,Food and non-alcoholic beverages,2021,65.31,1.6
+EE,Estonia,CP01,Food and non-alcoholic beverages,2022,78.26,19.8
+EE,Estonia,CP01,Food and non-alcoholic beverages,2023,90.48,15.6
+EE,Estonia,CP01,Food and non-alcoholic beverages,2024,93.47,3.3
+EE,Estonia,CP01,Food and non-alcoholic beverages,2025,100.0,7.0
+EE,Estonia,CP011,Food,2016,56.16,0.0
+EE,Estonia,CP011,Food,2017,59.5,5.9
+EE,Estonia,CP011,Food,2018,61.45,3.3
+EE,Estonia,CP011,Food,2019,63.4,3.2
+EE,Estonia,CP011,Food,2020,64.71,2.1
+EE,Estonia,CP011,Food,2021,65.81,1.7
+EE,Estonia,CP011,Food,2022,79.27,20.5
+EE,Estonia,CP011,Food,2023,92.02,16.1
+EE,Estonia,CP011,Food,2024,94.18,2.4
+EE,Estonia,CP011,Food,2025,100.0,6.2
+EE,Estonia,CP0111,Cereals and cereal products (ND),2016,58.16,1.0
+EE,Estonia,CP0111,Cereals and cereal products (ND),2017,59.34,2.0
+EE,Estonia,CP0111,Cereals and cereal products (ND),2018,61.16,3.1
+EE,Estonia,CP0111,Cereals and cereal products (ND),2019,64.12,4.8
+EE,Estonia,CP0111,Cereals and cereal products (ND),2020,65.06,1.5
+EE,Estonia,CP0111,Cereals and cereal products (ND),2021,65.5,0.7
+EE,Estonia,CP0111,Cereals and cereal products (ND),2022,79.61,21.6
+EE,Estonia,CP0111,Cereals and cereal products (ND),2023,94.43,18.6
+EE,Estonia,CP0111,Cereals and cereal products (ND),2024,95.94,1.6
+EE,Estonia,CP0111,Cereals and cereal products (ND),2025,100.0,4.2
+EE,Estonia,CP01111,Cereals (ND),2016,56.74,-0.2
+EE,Estonia,CP01111,Cereals (ND),2017,55.38,-2.4
+EE,Estonia,CP01111,Cereals (ND),2018,54.23,-2.1
+EE,Estonia,CP01111,Cereals (ND),2019,57.5,6.0
+EE,Estonia,CP01111,Cereals (ND),2020,60.8,5.7
+EE,Estonia,CP01111,Cereals (ND),2021,61.38,1.0
+EE,Estonia,CP01111,Cereals (ND),2022,85.13,38.7
+EE,Estonia,CP01111,Cereals (ND),2023,97.87,15.0
+EE,Estonia,CP01111,Cereals (ND),2024,99.18,1.3
+EE,Estonia,CP01111,Cereals (ND),2025,100.0,0.8
+EE,Estonia,TOTAL,Total,2016,62.0,0.8
+EE,Estonia,TOTAL,Total,2017,64.27,3.7
+EE,Estonia,TOTAL,Total,2018,66.46,3.4
+EE,Estonia,TOTAL,Total,2019,67.97,2.3
+EE,Estonia,TOTAL,Total,2020,67.54,-0.6
+EE,Estonia,TOTAL,Total,2021,70.57,4.5
+EE,Estonia,TOTAL,Total,2022,84.29,19.4
+EE,Estonia,TOTAL,Total,2023,91.97,9.1
+EE,Estonia,TOTAL,Total,2024,95.41,3.7
+EE,Estonia,TOTAL,Total,2025,100.0,4.8
+EL,Greece,CP01,Food and non-alcoholic beverages,2016,73.53,-0.1
+EL,Greece,CP01,Food and non-alcoholic beverages,2017,73.68,0.2
+EL,Greece,CP01,Food and non-alcoholic beverages,2018,73.94,0.4
+EL,Greece,CP01,Food and non-alcoholic beverages,2019,73.81,-0.2
+EL,Greece,CP01,Food and non-alcoholic beverages,2020,74.98,1.6
+EL,Greece,CP01,Food and non-alcoholic beverages,2021,76.08,1.5
+EL,Greece,CP01,Food and non-alcoholic beverages,2022,84.98,11.7
+EL,Greece,CP01,Food and non-alcoholic beverages,2023,94.84,11.6
+EL,Greece,CP01,Food and non-alcoholic beverages,2024,97.77,3.1
+EL,Greece,CP01,Food and non-alcoholic beverages,2025,100.0,2.3
+EL,Greece,CP011,Food,2016,73.45,-0.2
+EL,Greece,CP011,Food,2017,73.51,0.1
+EL,Greece,CP011,Food,2018,73.71,0.3
+EL,Greece,CP011,Food,2019,73.64,-0.1
+EL,Greece,CP011,Food,2020,74.97,1.8
+EL,Greece,CP011,Food,2021,76.16,1.6
+EL,Greece,CP011,Food,2022,85.3,12.0
+EL,Greece,CP011,Food,2023,95.24,11.7
+EL,Greece,CP011,Food,2024,98.03,2.9
+EL,Greece,CP011,Food,2025,100.0,2.0
+EL,Greece,CP0111,Cereals and cereal products (ND),2016,80.16,1.0
+EL,Greece,CP0111,Cereals and cereal products (ND),2017,79.1,-1.3
+EL,Greece,CP0111,Cereals and cereal products (ND),2018,78.85,-0.3
+EL,Greece,CP0111,Cereals and cereal products (ND),2019,78.16,-0.9
+EL,Greece,CP0111,Cereals and cereal products (ND),2020,78.37,0.3
+EL,Greece,CP0111,Cereals and cereal products (ND),2021,78.95,0.7
+EL,Greece,CP0111,Cereals and cereal products (ND),2022,90.02,14.0
+EL,Greece,CP0111,Cereals and cereal products (ND),2023,98.15,9.0
+EL,Greece,CP0111,Cereals and cereal products (ND),2024,98.41,0.3
+EL,Greece,CP0111,Cereals and cereal products (ND),2025,100.0,1.6
+EL,Greece,CP01111,Cereals (ND),2016,77.94,0.3
+EL,Greece,CP01111,Cereals (ND),2017,76.73,-1.5
+EL,Greece,CP01111,Cereals (ND),2018,75.92,-1.1
+EL,Greece,CP01111,Cereals (ND),2019,76.93,1.3
+EL,Greece,CP01111,Cereals (ND),2020,81.0,5.3
+EL,Greece,CP01111,Cereals (ND),2021,81.23,0.3
+EL,Greece,CP01111,Cereals (ND),2022,85.91,5.8
+EL,Greece,CP01111,Cereals (ND),2023,96.95,12.9
+EL,Greece,CP01111,Cereals (ND),2024,99.29,2.4
+EL,Greece,CP01111,Cereals (ND),2025,100.0,0.7
+EL,Greece,TOTAL,Total,2016,81.48,0.0
+EL,Greece,TOTAL,Total,2017,82.4,1.1
+EL,Greece,TOTAL,Total,2018,83.04,0.8
+EL,Greece,TOTAL,Total,2019,83.47,0.5
+EL,Greece,TOTAL,Total,2020,82.42,-1.3
+EL,Greece,TOTAL,Total,2021,82.89,0.6
+EL,Greece,TOTAL,Total,2022,90.6,9.3
+EL,Greece,TOTAL,Total,2023,94.37,4.2
+EL,Greece,TOTAL,Total,2024,97.19,3.0
+EL,Greece,TOTAL,Total,2025,100.0,2.9
+ES,Spain,CP01,Food and non-alcoholic beverages,2016,69.76,1.4
+ES,Spain,CP01,Food and non-alcoholic beverages,2017,70.62,1.2
+ES,Spain,CP01,Food and non-alcoholic beverages,2018,71.78,1.6
+ES,Spain,CP01,Food and non-alcoholic beverages,2019,72.52,1.0
+ES,Spain,CP01,Food and non-alcoholic beverages,2020,74.23,2.4
+ES,Spain,CP01,Food and non-alcoholic beverages,2021,75.6,1.8
+ES,Spain,CP01,Food and non-alcoholic beverages,2022,84.4,11.6
+ES,Spain,CP01,Food and non-alcoholic beverages,2023,94.24,11.7
+ES,Spain,CP01,Food and non-alcoholic beverages,2024,97.6,3.6
+ES,Spain,CP01,Food and non-alcoholic beverages,2025,100.0,2.5
+ES,Spain,CP011,Food,2016,70.04,1.4
+ES,Spain,CP011,Food,2017,70.92,1.3
+ES,Spain,CP011,Food,2018,72.05,1.6
+ES,Spain,CP011,Food,2019,72.78,1.0
+ES,Spain,CP011,Food,2020,74.52,2.4
+ES,Spain,CP011,Food,2021,75.73,1.6
+ES,Spain,CP011,Food,2022,84.73,11.9
+ES,Spain,CP011,Food,2023,94.58,11.6
+ES,Spain,CP011,Food,2024,97.91,3.5
+ES,Spain,CP011,Food,2025,100.0,2.1
+ES,Spain,CP0111,Cereals and cereal products (ND),2016,73.96,0.3
+ES,Spain,CP0111,Cereals and cereal products (ND),2017,73.84,-0.2
+ES,Spain,CP0111,Cereals and cereal products (ND),2018,74.48,0.9
+ES,Spain,CP0111,Cereals and cereal products (ND),2019,75.45,1.3
+ES,Spain,CP0111,Cereals and cereal products (ND),2020,76.03,0.8
+ES,Spain,CP0111,Cereals and cereal products (ND),2021,76.61,0.8
+ES,Spain,CP0111,Cereals and cereal products (ND),2022,88.41,15.4
+ES,Spain,CP0111,Cereals and cereal products (ND),2023,97.7,10.5
+ES,Spain,CP0111,Cereals and cereal products (ND),2024,99.08,1.4
+ES,Spain,CP0111,Cereals and cereal products (ND),2025,100.0,0.9
+ES,Spain,CP01111,Cereals (ND),2016,69.95,1.2
+ES,Spain,CP01111,Cereals (ND),2017,69.51,-0.6
+ES,Spain,CP01111,Cereals (ND),2018,70.32,1.2
+ES,Spain,CP01111,Cereals (ND),2019,70.62,0.4
+ES,Spain,CP01111,Cereals (ND),2020,71.42,1.1
+ES,Spain,CP01111,Cereals (ND),2021,71.71,0.4
+ES,Spain,CP01111,Cereals (ND),2022,80.41,12.1
+ES,Spain,CP01111,Cereals (ND),2023,95.95,19.3
+ES,Spain,CP01111,Cereals (ND),2024,97.26,1.4
+ES,Spain,CP01111,Cereals (ND),2025,100.0,2.8
+ES,Spain,TOTAL,Total,2016,78.7,-0.3
+ES,Spain,TOTAL,Total,2017,80.3,2.0
+ES,Spain,TOTAL,Total,2018,81.69,1.7
+ES,Spain,TOTAL,Total,2019,82.33,0.8
+ES,Spain,TOTAL,Total,2020,82.05,-0.3
+ES,Spain,TOTAL,Total,2021,84.52,3.0
+ES,Spain,TOTAL,Total,2022,91.55,8.3
+ES,Spain,TOTAL,Total,2023,94.66,3.4
+ES,Spain,TOTAL,Total,2024,97.38,2.9
+ES,Spain,TOTAL,Total,2025,100.0,2.7
+FI,Finland,CP01,Food and non-alcoholic beverages,2016,77.8,-1.1
+FI,Finland,CP01,Food and non-alcoholic beverages,2017,77.07,-0.9
+FI,Finland,CP01,Food and non-alcoholic beverages,2018,78.56,1.9
+FI,Finland,CP01,Food and non-alcoholic beverages,2019,79.51,1.2
+FI,Finland,CP01,Food and non-alcoholic beverages,2020,80.83,1.7
+FI,Finland,CP01,Food and non-alcoholic beverages,2021,81.29,0.6
+FI,Finland,CP01,Food and non-alcoholic beverages,2022,89.83,10.5
+FI,Finland,CP01,Food and non-alcoholic beverages,2023,97.93,9.0
+FI,Finland,CP01,Food and non-alcoholic beverages,2024,97.92,0.0
+FI,Finland,CP01,Food and non-alcoholic beverages,2025,100.0,2.1
+FI,Finland,CP011,Food,2016,79.23,-1.0
+FI,Finland,CP011,Food,2017,78.21,-1.3
+FI,Finland,CP011,Food,2018,79.89,2.2
+FI,Finland,CP011,Food,2019,80.85,1.2
+FI,Finland,CP011,Food,2020,81.91,1.3
+FI,Finland,CP011,Food,2021,82.13,0.3
+FI,Finland,CP011,Food,2022,90.48,10.2
+FI,Finland,CP011,Food,2023,99.13,9.6
+FI,Finland,CP011,Food,2024,98.61,-0.5
+FI,Finland,CP011,Food,2025,100.0,1.4
+FI,Finland,CP0111,Cereals and cereal products (ND),2016,79.14,-0.8
+FI,Finland,CP0111,Cereals and cereal products (ND),2017,79.05,-0.1
+FI,Finland,CP0111,Cereals and cereal products (ND),2018,79.43,0.5
+FI,Finland,CP0111,Cereals and cereal products (ND),2019,81.13,2.1
+FI,Finland,CP0111,Cereals and cereal products (ND),2020,81.68,0.7
+FI,Finland,CP0111,Cereals and cereal products (ND),2021,82.35,0.8
+FI,Finland,CP0111,Cereals and cereal products (ND),2022,90.13,9.5
+FI,Finland,CP0111,Cereals and cereal products (ND),2023,99.97,10.9
+FI,Finland,CP0111,Cereals and cereal products (ND),2024,99.94,0.0
+FI,Finland,CP0111,Cereals and cereal products (ND),2025,100.0,0.1
+FI,Finland,CP01111,Cereals (ND),2016,80.81,1.6
+FI,Finland,CP01111,Cereals (ND),2017,79.29,-1.9
+FI,Finland,CP01111,Cereals (ND),2018,78.68,-0.8
+FI,Finland,CP01111,Cereals (ND),2019,79.47,1.0
+FI,Finland,CP01111,Cereals (ND),2020,80.93,1.8
+FI,Finland,CP01111,Cereals (ND),2021,81.76,1.0
+FI,Finland,CP01111,Cereals (ND),2022,87.9,7.5
+FI,Finland,CP01111,Cereals (ND),2023,96.32,9.6
+FI,Finland,CP01111,Cereals (ND),2024,100.54,4.4
+FI,Finland,CP01111,Cereals (ND),2025,100.0,-0.5
+FI,Finland,TOTAL,Total,2016,82.28,0.4
+FI,Finland,TOTAL,Total,2017,82.97,0.8
+FI,Finland,TOTAL,Total,2018,83.94,1.2
+FI,Finland,TOTAL,Total,2019,84.89,1.1
+FI,Finland,TOTAL,Total,2020,85.22,0.4
+FI,Finland,TOTAL,Total,2021,86.98,2.1
+FI,Finland,TOTAL,Total,2022,93.22,7.2
+FI,Finland,TOTAL,Total,2023,97.26,4.3
+FI,Finland,TOTAL,Total,2024,98.21,1.0
+FI,Finland,TOTAL,Total,2025,100.0,1.8
+FR,France,CP01,Food and non-alcoholic beverages,2016,74.55,0.6
+FR,France,CP01,Food and non-alcoholic beverages,2017,75.36,1.1
+FR,France,CP01,Food and non-alcoholic beverages,2018,76.84,2.0
+FR,France,CP01,Food and non-alcoholic beverages,2019,78.72,2.4
+FR,France,CP01,Food and non-alcoholic beverages,2020,80.31,2.0
+FR,France,CP01,Food and non-alcoholic beverages,2021,80.81,0.6
+FR,France,CP01,Food and non-alcoholic beverages,2022,86.69,7.3
+FR,France,CP01,Food and non-alcoholic beverages,2023,97.39,12.4
+FR,France,CP01,Food and non-alcoholic beverages,2024,98.72,1.4
+FR,France,CP01,Food and non-alcoholic beverages,2025,100.0,1.3
+FR,France,CP011,Food,2016,74.57,0.7
+FR,France,CP011,Food,2017,75.41,1.1
+FR,France,CP011,Food,2018,76.96,2.0
+FR,France,CP011,Food,2019,78.87,2.5
+FR,France,CP011,Food,2020,80.62,2.2
+FR,France,CP011,Food,2021,81.15,0.7
+FR,France,CP011,Food,2022,87.19,7.4
+FR,France,CP011,Food,2023,98.01,12.4
+FR,France,CP011,Food,2024,99.26,1.3
+FR,France,CP011,Food,2025,100.0,0.7
+FR,France,CP0111,Cereals and cereal products (ND),2016,78.59,0.0
+FR,France,CP0111,Cereals and cereal products (ND),2017,78.87,0.4
+FR,France,CP0111,Cereals and cereal products (ND),2018,79.74,1.1
+FR,France,CP0111,Cereals and cereal products (ND),2019,80.95,1.5
+FR,France,CP0111,Cereals and cereal products (ND),2020,81.46,0.6
+FR,France,CP0111,Cereals and cereal products (ND),2021,81.79,0.4
+FR,France,CP0111,Cereals and cereal products (ND),2022,87.68,7.2
+FR,France,CP0111,Cereals and cereal products (ND),2023,98.17,12.0
+FR,France,CP0111,Cereals and cereal products (ND),2024,99.42,1.3
+FR,France,CP0111,Cereals and cereal products (ND),2025,100.0,0.6
+FR,France,CP01111,Cereals (ND),2016,79.18,-2.3
+FR,France,CP01111,Cereals (ND),2017,77.45,-2.2
+FR,France,CP01111,Cereals (ND),2018,78.09,0.8
+FR,France,CP01111,Cereals (ND),2019,78.87,1.0
+FR,France,CP01111,Cereals (ND),2020,79.06,0.2
+FR,France,CP01111,Cereals (ND),2021,79.02,0.0
+FR,France,CP01111,Cereals (ND),2022,85.52,8.2
+FR,France,CP01111,Cereals (ND),2023,100.05,17.0
+FR,France,CP01111,Cereals (ND),2024,101.16,1.1
+FR,France,CP01111,Cereals (ND),2025,100.0,-1.1
+FR,France,TOTAL,Total,2016,80.61,0.3
+FR,France,TOTAL,Total,2017,81.55,1.2
+FR,France,TOTAL,Total,2018,83.26,2.1
+FR,France,TOTAL,Total,2019,84.34,1.3
+FR,France,TOTAL,Total,2020,84.78,0.5
+FR,France,TOTAL,Total,2021,86.54,2.1
+FR,France,TOTAL,Total,2022,91.65,5.9
+FR,France,TOTAL,Total,2023,96.84,5.7
+FR,France,TOTAL,Total,2024,99.08,2.3
+FR,France,TOTAL,Total,2025,100.0,0.9
+HR,Croatia,CP01,Food and non-alcoholic beverages,2016,65.04,-0.4
+HR,Croatia,CP01,Food and non-alcoholic beverages,2017,66.91,2.9
+HR,Croatia,CP01,Food and non-alcoholic beverages,2018,67.48,0.9
+HR,Croatia,CP01,Food and non-alcoholic beverages,2019,67.45,-0.1
+HR,Croatia,CP01,Food and non-alcoholic beverages,2020,68.71,1.9
+HR,Croatia,CP01,Food and non-alcoholic beverages,2021,70.0,1.9
+HR,Croatia,CP01,Food and non-alcoholic beverages,2022,80.96,15.7
+HR,Croatia,CP01,Food and non-alcoholic beverages,2023,91.27,12.7
+HR,Croatia,CP01,Food and non-alcoholic beverages,2024,94.96,4.0
+HR,Croatia,CP01,Food and non-alcoholic beverages,2025,100.0,5.3
+HR,Croatia,CP011,Food,2016,65.37,-0.6
+HR,Croatia,CP011,Food,2017,67.31,3.0
+HR,Croatia,CP011,Food,2018,67.85,0.8
+HR,Croatia,CP011,Food,2019,67.76,-0.1
+HR,Croatia,CP011,Food,2020,68.91,1.7
+HR,Croatia,CP011,Food,2021,70.15,1.8
+HR,Croatia,CP011,Food,2022,81.72,16.5
+HR,Croatia,CP011,Food,2023,92.32,13.0
+HR,Croatia,CP011,Food,2024,95.68,3.6
+HR,Croatia,CP011,Food,2025,100.0,4.5
+HR,Croatia,CP0111,Cereals and cereal products (ND),2016,62.26,0.7
+HR,Croatia,CP0111,Cereals and cereal products (ND),2017,62.2,-0.1
+HR,Croatia,CP0111,Cereals and cereal products (ND),2018,63.06,1.4
+HR,Croatia,CP0111,Cereals and cereal products (ND),2019,64.66,2.5
+HR,Croatia,CP0111,Cereals and cereal products (ND),2020,65.02,0.6
+HR,Croatia,CP0111,Cereals and cereal products (ND),2021,66.89,2.9
+HR,Croatia,CP0111,Cereals and cereal products (ND),2022,82.14,22.8
+HR,Croatia,CP0111,Cereals and cereal products (ND),2023,95.78,16.6
+HR,Croatia,CP0111,Cereals and cereal products (ND),2024,98.82,3.2
+HR,Croatia,CP0111,Cereals and cereal products (ND),2025,100.0,1.2
+HR,Croatia,CP01111,Cereals (ND),2016,76.19,4.9
+HR,Croatia,CP01111,Cereals (ND),2017,75.04,-1.5
+HR,Croatia,CP01111,Cereals (ND),2018,75.43,0.5
+HR,Croatia,CP01111,Cereals (ND),2019,73.76,-2.2
+HR,Croatia,CP01111,Cereals (ND),2020,76.13,3.2
+HR,Croatia,CP01111,Cereals (ND),2021,78.67,3.3
+HR,Croatia,CP01111,Cereals (ND),2022,92.56,17.7
+HR,Croatia,CP01111,Cereals (ND),2023,100.79,8.9
+HR,Croatia,CP01111,Cereals (ND),2024,100.46,-0.3
+HR,Croatia,CP01111,Cereals (ND),2025,100.0,-0.5
+HR,Croatia,TOTAL,Total,2016,72.1,-0.6
+HR,Croatia,TOTAL,Total,2017,73.04,1.3
+HR,Croatia,TOTAL,Total,2018,74.18,1.6
+HR,Croatia,TOTAL,Total,2019,74.77,0.8
+HR,Croatia,TOTAL,Total,2020,74.78,0.0
+HR,Croatia,TOTAL,Total,2021,76.78,2.7
+HR,Croatia,TOTAL,Total,2022,84.97,10.7
+HR,Croatia,TOTAL,Total,2023,92.1,8.4
+HR,Croatia,TOTAL,Total,2024,95.8,4.0
+HR,Croatia,TOTAL,Total,2025,100.0,4.4
+HU,Hungary,CP01,Food and non-alcoholic beverages,2016,48.57,0.3
+HU,Hungary,CP01,Food and non-alcoholic beverages,2017,49.86,2.7
+HU,Hungary,CP01,Food and non-alcoholic beverages,2018,51.84,4.0
+HU,Hungary,CP01,Food and non-alcoholic beverages,2019,54.48,5.1
+HU,Hungary,CP01,Food and non-alcoholic beverages,2020,58.41,7.2
+HU,Hungary,CP01,Food and non-alcoholic beverages,2021,60.39,3.4
+HU,Hungary,CP01,Food and non-alcoholic beverages,2022,77.16,27.8
+HU,Hungary,CP01,Food and non-alcoholic beverages,2023,95.54,23.8
+HU,Hungary,CP01,Food and non-alcoholic beverages,2024,96.3,0.8
+HU,Hungary,CP01,Food and non-alcoholic beverages,2025,100.0,3.8
+HU,Hungary,CP011,Food,2016,48.38,0.1
+HU,Hungary,CP011,Food,2017,49.71,2.7
+HU,Hungary,CP011,Food,2018,51.84,4.3
+HU,Hungary,CP011,Food,2019,54.7,5.5
+HU,Hungary,CP011,Food,2020,59.16,8.1
+HU,Hungary,CP011,Food,2021,61.24,3.5
+HU,Hungary,CP011,Food,2022,79.02,29.0
+HU,Hungary,CP011,Food,2023,97.14,22.9
+HU,Hungary,CP011,Food,2024,97.15,0.0
+HU,Hungary,CP011,Food,2025,100.0,2.9
+HU,Hungary,CP0111,Cereals and cereal products (ND),2016,43.3,0.7
+HU,Hungary,CP0111,Cereals and cereal products (ND),2017,44.53,2.8
+HU,Hungary,CP0111,Cereals and cereal products (ND),2018,46.59,4.6
+HU,Hungary,CP0111,Cereals and cereal products (ND),2019,49.48,6.2
+HU,Hungary,CP0111,Cereals and cereal products (ND),2020,51.96,5.0
+HU,Hungary,CP0111,Cereals and cereal products (ND),2021,55.07,6.0
+HU,Hungary,CP0111,Cereals and cereal products (ND),2022,77.0,39.8
+HU,Hungary,CP0111,Cereals and cereal products (ND),2023,97.92,27.2
+HU,Hungary,CP0111,Cereals and cereal products (ND),2024,95.35,-2.6
+HU,Hungary,CP0111,Cereals and cereal products (ND),2025,100.0,4.9
+HU,Hungary,CP01111,Cereals (ND),2016,51.84,1.8
+HU,Hungary,CP01111,Cereals (ND),2017,51.57,-0.5
+HU,Hungary,CP01111,Cereals (ND),2018,52.01,0.8
+HU,Hungary,CP01111,Cereals (ND),2019,54.7,5.2
+HU,Hungary,CP01111,Cereals (ND),2020,58.67,7.3
+HU,Hungary,CP01111,Cereals (ND),2021,62.81,7.1
+HU,Hungary,CP01111,Cereals (ND),2022,82.61,31.5
+HU,Hungary,CP01111,Cereals (ND),2023,101.04,22.3
+HU,Hungary,CP01111,Cereals (ND),2024,99.14,-1.9
+HU,Hungary,CP01111,Cereals (ND),2025,100.0,0.9
+HU,Hungary,TOTAL,Total,2016,57.74,0.4
+HU,Hungary,TOTAL,Total,2017,59.12,2.4
+HU,Hungary,TOTAL,Total,2018,60.84,2.9
+HU,Hungary,TOTAL,Total,2019,62.92,3.4
+HU,Hungary,TOTAL,Total,2020,65.05,3.4
+HU,Hungary,TOTAL,Total,2021,68.43,5.2
+HU,Hungary,TOTAL,Total,2022,78.88,15.3
+HU,Hungary,TOTAL,Total,2023,92.32,17.0
+HU,Hungary,TOTAL,Total,2024,95.75,3.7
+HU,Hungary,TOTAL,Total,2025,100.0,4.4
+IE,Ireland,CP01,Food and non-alcoholic beverages,2016,85.2,-1.3
+IE,Ireland,CP01,Food and non-alcoholic beverages,2017,83.41,-2.1
+IE,Ireland,CP01,Food and non-alcoholic beverages,2018,81.73,-2.0
+IE,Ireland,CP01,Food and non-alcoholic beverages,2019,81.17,-0.7
+IE,Ireland,CP01,Food and non-alcoholic beverages,2020,80.05,-1.4
+IE,Ireland,CP01,Food and non-alcoholic beverages,2021,79.84,-0.3
+IE,Ireland,CP01,Food and non-alcoholic beverages,2022,85.34,6.9
+IE,Ireland,CP01,Food and non-alcoholic beverages,2023,93.72,9.8
+IE,Ireland,CP01,Food and non-alcoholic beverages,2024,96.17,2.6
+IE,Ireland,CP01,Food and non-alcoholic beverages,2025,100.0,4.0
+IE,Ireland,CP011,Food,2016,85.44,-1.4
+IE,Ireland,CP011,Food,2017,83.71,-2.0
+IE,Ireland,CP011,Food,2018,81.89,-2.2
+IE,Ireland,CP011,Food,2019,81.37,-0.6
+IE,Ireland,CP011,Food,2020,80.37,-1.2
+IE,Ireland,CP011,Food,2021,80.08,-0.4
+IE,Ireland,CP011,Food,2022,85.77,7.1
+IE,Ireland,CP011,Food,2023,94.05,9.6
+IE,Ireland,CP011,Food,2024,96.28,2.4
+IE,Ireland,CP011,Food,2025,100.0,3.9
+IE,Ireland,CP0111,Cereals and cereal products (ND),2016,84.19,-1.7
+IE,Ireland,CP0111,Cereals and cereal products (ND),2017,82.14,-2.4
+IE,Ireland,CP0111,Cereals and cereal products (ND),2018,80.32,-2.2
+IE,Ireland,CP0111,Cereals and cereal products (ND),2019,80.16,-0.2
+IE,Ireland,CP0111,Cereals and cereal products (ND),2020,79.64,-0.6
+IE,Ireland,CP0111,Cereals and cereal products (ND),2021,80.18,0.7
+IE,Ireland,CP0111,Cereals and cereal products (ND),2022,86.81,8.3
+IE,Ireland,CP0111,Cereals and cereal products (ND),2023,95.23,9.7
+IE,Ireland,CP0111,Cereals and cereal products (ND),2024,97.52,2.4
+IE,Ireland,CP0111,Cereals and cereal products (ND),2025,100.0,2.5
+IE,Ireland,CP01111,Cereals (ND),2016,104.61,-2.8
+IE,Ireland,CP01111,Cereals (ND),2017,98.14,-6.2
+IE,Ireland,CP01111,Cereals (ND),2018,92.55,-5.7
+IE,Ireland,CP01111,Cereals (ND),2019,87.79,-5.1
+IE,Ireland,CP01111,Cereals (ND),2020,86.38,-1.6
+IE,Ireland,CP01111,Cereals (ND),2021,83.64,-3.2
+IE,Ireland,CP01111,Cereals (ND),2022,86.47,3.4
+IE,Ireland,CP01111,Cereals (ND),2023,95.57,10.5
+IE,Ireland,CP01111,Cereals (ND),2024,99.67,4.3
+IE,Ireland,CP01111,Cereals (ND),2025,100.0,0.3
+IE,Ireland,TOTAL,Total,2016,81.89,-0.2
+IE,Ireland,TOTAL,Total,2017,82.1,0.3
+IE,Ireland,TOTAL,Total,2018,82.71,0.7
+IE,Ireland,TOTAL,Total,2019,83.43,0.9
+IE,Ireland,TOTAL,Total,2020,83.04,-0.5
+IE,Ireland,TOTAL,Total,2021,85.05,2.4
+IE,Ireland,TOTAL,Total,2022,91.92,8.1
+IE,Ireland,TOTAL,Total,2023,96.69,5.2
+IE,Ireland,TOTAL,Total,2024,97.98,1.3
+IE,Ireland,TOTAL,Total,2025,100.0,2.1
+IS,Iceland,CP01,Food and non-alcoholic beverages,2016,66.9,
+IS,Iceland,CP01,Food and non-alcoholic beverages,2017,65.3,-2.4
+IS,Iceland,CP01,Food and non-alcoholic beverages,2018,66.86,2.4
+IS,Iceland,CP01,Food and non-alcoholic beverages,2019,69.39,3.8
+IS,Iceland,CP01,Food and non-alcoholic beverages,2020,72.69,4.8
+IS,Iceland,CP01,Food and non-alcoholic beverages,2021,75.19,3.4
+IS,Iceland,CP01,Food and non-alcoholic beverages,2022,80.76,7.4
+IS,Iceland,CP01,Food and non-alcoholic beverages,2023,90.13,11.6
+IS,Iceland,CP01,Food and non-alcoholic beverages,2024,95.01,5.4
+IS,Iceland,CP01,Food and non-alcoholic beverages,2025,100.0,5.3
+IS,Iceland,CP011,Food,2016,66.27,
+IS,Iceland,CP011,Food,2017,64.8,-2.2
+IS,Iceland,CP011,Food,2018,66.4,2.5
+IS,Iceland,CP011,Food,2019,68.98,3.9
+IS,Iceland,CP011,Food,2020,72.36,4.9
+IS,Iceland,CP011,Food,2021,74.96,3.6
+IS,Iceland,CP011,Food,2022,80.57,7.5
+IS,Iceland,CP011,Food,2023,90.09,11.8
+IS,Iceland,CP011,Food,2024,95.1,5.6
+IS,Iceland,CP011,Food,2025,100.0,5.1
+IS,Iceland,CP0111,Cereals and cereal products (ND),2016,69.68,
+IS,Iceland,CP0111,Cereals and cereal products (ND),2017,67.2,-3.6
+IS,Iceland,CP0111,Cereals and cereal products (ND),2018,68.68,2.2
+IS,Iceland,CP0111,Cereals and cereal products (ND),2019,71.35,3.9
+IS,Iceland,CP0111,Cereals and cereal products (ND),2020,74.99,5.1
+IS,Iceland,CP0111,Cereals and cereal products (ND),2021,78.58,4.8
+IS,Iceland,CP0111,Cereals and cereal products (ND),2022,83.89,6.8
+IS,Iceland,CP0111,Cereals and cereal products (ND),2023,93.24,11.1
+IS,Iceland,CP0111,Cereals and cereal products (ND),2024,96.83,3.8
+IS,Iceland,CP0111,Cereals and cereal products (ND),2025,100.0,3.3
+IS,Iceland,CP01111,Cereals (ND),2016,80.09,
+IS,Iceland,CP01111,Cereals (ND),2017,70.93,-11.4
+IS,Iceland,CP01111,Cereals (ND),2018,68.54,-3.4
+IS,Iceland,CP01111,Cereals (ND),2019,74.43,8.6
+IS,Iceland,CP01111,Cereals (ND),2020,80.97,8.8
+IS,Iceland,CP01111,Cereals (ND),2021,83.51,3.1
+IS,Iceland,CP01111,Cereals (ND),2022,85.09,1.9
+IS,Iceland,CP01111,Cereals (ND),2023,93.3,9.6
+IS,Iceland,CP01111,Cereals (ND),2024,97.62,4.6
+IS,Iceland,CP01111,Cereals (ND),2025,100.0,2.4
+IS,Iceland,TOTAL,Total,2016,76.23,
+IS,Iceland,TOTAL,Total,2017,74.97,-1.7
+IS,Iceland,TOTAL,Total,2018,75.53,0.7
+IS,Iceland,TOTAL,Total,2019,77.04,2.0
+IS,Iceland,TOTAL,Total,2020,77.95,1.2
+IS,Iceland,TOTAL,Total,2021,80.81,3.7
+IS,Iceland,TOTAL,Total,2022,85.43,5.7
+IS,Iceland,TOTAL,Total,2023,92.25,8.0
+IS,Iceland,TOTAL,Total,2024,96.41,4.5
+IS,Iceland,TOTAL,Total,2025,100.0,3.7
+IT,Italy,CP01,Food and non-alcoholic beverages,2016,74.1,0.2
+IT,Italy,CP01,Food and non-alcoholic beverages,2017,75.6,2.0
+IT,Italy,CP01,Food and non-alcoholic beverages,2018,76.5,1.2
+IT,Italy,CP01,Food and non-alcoholic beverages,2019,77.1,0.7
+IT,Italy,CP01,Food and non-alcoholic beverages,2020,78.3,1.5
+IT,Italy,CP01,Food and non-alcoholic beverages,2021,78.7,0.5
+IT,Italy,CP01,Food and non-alcoholic beverages,2022,86.0,9.3
+IT,Italy,CP01,Food and non-alcoholic beverages,2023,94.7,10.2
+IT,Italy,CP01,Food and non-alcoholic beverages,2024,97.1,2.5
+IT,Italy,CP01,Food and non-alcoholic beverages,2025,100.0,3.0
+IT,Italy,CP011,Food,2016,74.2,0.3
+IT,Italy,CP011,Food,2017,75.7,2.1
+IT,Italy,CP011,Food,2018,76.6,1.2
+IT,Italy,CP011,Food,2019,77.3,0.8
+IT,Italy,CP011,Food,2020,78.5,1.7
+IT,Italy,CP011,Food,2021,79.0,0.5
+IT,Italy,CP011,Food,2022,86.4,9.4
+IT,Italy,CP011,Food,2023,95.2,10.2
+IT,Italy,CP011,Food,2024,97.5,2.4
+IT,Italy,CP011,Food,2025,100.0,2.6
+IT,Italy,CP0111,Cereals and cereal products (ND),2016,77.2,0.1
+IT,Italy,CP0111,Cereals and cereal products (ND),2017,77.3,0.1
+IT,Italy,CP0111,Cereals and cereal products (ND),2018,78.2,1.2
+IT,Italy,CP0111,Cereals and cereal products (ND),2019,78.4,0.3
+IT,Italy,CP0111,Cereals and cereal products (ND),2020,78.9,0.6
+IT,Italy,CP0111,Cereals and cereal products (ND),2021,79.3,0.4
+IT,Italy,CP0111,Cereals and cereal products (ND),2022,88.5,11.6
+IT,Italy,CP0111,Cereals and cereal products (ND),2023,98.6,11.5
+IT,Italy,CP0111,Cereals and cereal products (ND),2024,98.8,0.2
+IT,Italy,CP0111,Cereals and cereal products (ND),2025,100.0,1.2
+IT,Italy,CP01111,Cereals (ND),2016,67.3,1.3
+IT,Italy,CP01111,Cereals (ND),2017,67.1,-0.3
+IT,Italy,CP01111,Cereals (ND),2018,67.4,0.4
+IT,Italy,CP01111,Cereals (ND),2019,68.0,0.9
+IT,Italy,CP01111,Cereals (ND),2020,68.3,0.5
+IT,Italy,CP01111,Cereals (ND),2021,68.7,0.6
+IT,Italy,CP01111,Cereals (ND),2022,81.1,18.1
+IT,Italy,CP01111,Cereals (ND),2023,99.7,22.9
+IT,Italy,CP01111,Cereals (ND),2024,97.4,-2.4
+IT,Italy,CP01111,Cereals (ND),2025,100.0,2.7
+IT,Italy,TOTAL,Total,2016,80.4,-0.1
+IT,Italy,TOTAL,Total,2017,81.5,1.3
+IT,Italy,TOTAL,Total,2018,82.5,1.2
+IT,Italy,TOTAL,Total,2019,83.0,0.7
+IT,Italy,TOTAL,Total,2020,82.9,-0.2
+IT,Italy,TOTAL,Total,2021,84.5,2.0
+IT,Italy,TOTAL,Total,2022,91.9,8.7
+IT,Italy,TOTAL,Total,2023,97.3,5.9
+IT,Italy,TOTAL,Total,2024,98.4,1.1
+IT,Italy,TOTAL,Total,2025,100.0,1.6
+LT,Lithuania,CP01,Food and non-alcoholic beverages,2016,58.12,1.3
+LT,Lithuania,CP01,Food and non-alcoholic beverages,2017,60.11,3.4
+LT,Lithuania,CP01,Food and non-alcoholic beverages,2018,60.99,1.5
+LT,Lithuania,CP01,Food and non-alcoholic beverages,2019,63.09,3.4
+LT,Lithuania,CP01,Food and non-alcoholic beverages,2020,64.59,2.4
+LT,Lithuania,CP01,Food and non-alcoholic beverages,2021,66.62,3.1
+LT,Lithuania,CP01,Food and non-alcoholic beverages,2022,83.87,25.9
+LT,Lithuania,CP01,Food and non-alcoholic beverages,2023,96.15,14.6
+LT,Lithuania,CP01,Food and non-alcoholic beverages,2024,95.67,-0.5
+LT,Lithuania,CP01,Food and non-alcoholic beverages,2025,100.0,4.5
+LT,Lithuania,CP011,Food,2016,57.52,1.3
+LT,Lithuania,CP011,Food,2017,59.52,3.5
+LT,Lithuania,CP011,Food,2018,60.56,1.8
+LT,Lithuania,CP011,Food,2019,62.78,3.7
+LT,Lithuania,CP011,Food,2020,64.39,2.6
+LT,Lithuania,CP011,Food,2021,66.47,3.2
+LT,Lithuania,CP011,Food,2022,83.87,26.2
+LT,Lithuania,CP011,Food,2023,96.24,14.8
+LT,Lithuania,CP011,Food,2024,96.02,-0.2
+LT,Lithuania,CP011,Food,2025,100.0,4.1
+LT,Lithuania,CP0111,Cereals and cereal products (ND),2016,58.45,0.6
+LT,Lithuania,CP0111,Cereals and cereal products (ND),2017,59.11,1.1
+LT,Lithuania,CP0111,Cereals and cereal products (ND),2018,60.03,1.5
+LT,Lithuania,CP0111,Cereals and cereal products (ND),2019,61.68,2.7
+LT,Lithuania,CP0111,Cereals and cereal products (ND),2020,63.49,2.9
+LT,Lithuania,CP0111,Cereals and cereal products (ND),2021,65.13,2.6
+LT,Lithuania,CP0111,Cereals and cereal products (ND),2022,83.45,28.1
+LT,Lithuania,CP0111,Cereals and cereal products (ND),2023,98.49,18.0
+LT,Lithuania,CP0111,Cereals and cereal products (ND),2024,97.88,-0.6
+LT,Lithuania,CP0111,Cereals and cereal products (ND),2025,100.0,2.2
+LT,Lithuania,CP01111,Cereals (ND),2016,59.95,3.4
+LT,Lithuania,CP01111,Cereals (ND),2017,59.52,-0.7
+LT,Lithuania,CP01111,Cereals (ND),2018,59.66,0.2
+LT,Lithuania,CP01111,Cereals (ND),2019,61.64,3.3
+LT,Lithuania,CP01111,Cereals (ND),2020,67.3,9.2
+LT,Lithuania,CP01111,Cereals (ND),2021,69.02,2.6
+LT,Lithuania,CP01111,Cereals (ND),2022,97.5,41.3
+LT,Lithuania,CP01111,Cereals (ND),2023,105.3,8.0
+LT,Lithuania,CP01111,Cereals (ND),2024,98.91,-6.1
+LT,Lithuania,CP01111,Cereals (ND),2025,100.0,1.1
+LT,Lithuania,TOTAL,Total,2016,64.54,0.7
+LT,Lithuania,TOTAL,Total,2017,66.94,3.7
+LT,Lithuania,TOTAL,Total,2018,68.64,2.5
+LT,Lithuania,TOTAL,Total,2019,70.18,2.2
+LT,Lithuania,TOTAL,Total,2020,70.92,1.1
+LT,Lithuania,TOTAL,Total,2021,74.2,4.6
+LT,Lithuania,TOTAL,Total,2022,88.19,18.9
+LT,Lithuania,TOTAL,Total,2023,95.86,8.7
+LT,Lithuania,TOTAL,Total,2024,96.67,0.9
+LT,Lithuania,TOTAL,Total,2025,100.0,3.4
+LU,Luxembourg,CP01,Food and non-alcoholic beverages,2016,73.5,1.5
+LU,Luxembourg,CP01,Food and non-alcoholic beverages,2017,75.51,2.7
+LU,Luxembourg,CP01,Food and non-alcoholic beverages,2018,77.1,2.1
+LU,Luxembourg,CP01,Food and non-alcoholic beverages,2019,78.23,1.5
+LU,Luxembourg,CP01,Food and non-alcoholic beverages,2020,80.25,2.6
+LU,Luxembourg,CP01,Food and non-alcoholic beverages,2021,81.06,1.0
+LU,Luxembourg,CP01,Food and non-alcoholic beverages,2022,86.77,7.0
+LU,Luxembourg,CP01,Food and non-alcoholic beverages,2023,95.84,10.5
+LU,Luxembourg,CP01,Food and non-alcoholic beverages,2024,97.99,2.2
+LU,Luxembourg,CP01,Food and non-alcoholic beverages,2025,100.0,2.0
+LU,Luxembourg,CP011,Food,2016,73.05,1.5
+LU,Luxembourg,CP011,Food,2017,75.1,2.8
+LU,Luxembourg,CP011,Food,2018,76.73,2.2
+LU,Luxembourg,CP011,Food,2019,77.85,1.5
+LU,Luxembourg,CP011,Food,2020,79.98,2.7
+LU,Luxembourg,CP011,Food,2021,80.86,1.1
+LU,Luxembourg,CP011,Food,2022,86.74,7.3
+LU,Luxembourg,CP011,Food,2023,95.94,10.6
+LU,Luxembourg,CP011,Food,2024,98.03,2.2
+LU,Luxembourg,CP011,Food,2025,100.0,2.0
+LU,Luxembourg,CP0111,Cereals and cereal products (ND),2016,70.7,1.6
+LU,Luxembourg,CP0111,Cereals and cereal products (ND),2017,72.3,2.3
+LU,Luxembourg,CP0111,Cereals and cereal products (ND),2018,73.71,1.9
+LU,Luxembourg,CP0111,Cereals and cereal products (ND),2019,75.43,2.3
+LU,Luxembourg,CP0111,Cereals and cereal products (ND),2020,77.2,2.3
+LU,Luxembourg,CP0111,Cereals and cereal products (ND),2021,79.04,2.4
+LU,Luxembourg,CP0111,Cereals and cereal products (ND),2022,85.63,8.3
+LU,Luxembourg,CP0111,Cereals and cereal products (ND),2023,95.38,11.4
+LU,Luxembourg,CP0111,Cereals and cereal products (ND),2024,97.55,2.3
+LU,Luxembourg,CP0111,Cereals and cereal products (ND),2025,100.0,2.5
+LU,Luxembourg,CP01111,Cereals (ND),2016,75.66,-1.0
+LU,Luxembourg,CP01111,Cereals (ND),2017,75.32,-0.4
+LU,Luxembourg,CP01111,Cereals (ND),2018,76.15,1.1
+LU,Luxembourg,CP01111,Cereals (ND),2019,77.5,1.8
+LU,Luxembourg,CP01111,Cereals (ND),2020,80.49,3.9
+LU,Luxembourg,CP01111,Cereals (ND),2021,81.7,1.5
+LU,Luxembourg,CP01111,Cereals (ND),2022,89.02,9.0
+LU,Luxembourg,CP01111,Cereals (ND),2023,100.35,12.7
+LU,Luxembourg,CP01111,Cereals (ND),2024,101.98,1.6
+LU,Luxembourg,CP01111,Cereals (ND),2025,100.0,-1.9
+LU,Luxembourg,TOTAL,Total,2016,78.2,0.0
+LU,Luxembourg,TOTAL,Total,2017,79.85,2.1
+LU,Luxembourg,TOTAL,Total,2018,81.46,2.0
+LU,Luxembourg,TOTAL,Total,2019,82.8,1.7
+LU,Luxembourg,TOTAL,Total,2020,82.8,0.0
+LU,Luxembourg,TOTAL,Total,2021,85.68,3.5
+LU,Luxembourg,TOTAL,Total,2022,92.67,8.2
+LU,Luxembourg,TOTAL,Total,2023,95.38,2.9
+LU,Luxembourg,TOTAL,Total,2024,97.53,2.3
+LU,Luxembourg,TOTAL,Total,2025,100.0,2.5
+LV,Latvia,CP01,Food and non-alcoholic beverages,2016,57.91,1.1
+LV,Latvia,CP01,Food and non-alcoholic beverages,2017,61.16,5.6
+LV,Latvia,CP01,Food and non-alcoholic beverages,2018,61.58,0.7
+LV,Latvia,CP01,Food and non-alcoholic beverages,2019,63.37,2.9
+LV,Latvia,CP01,Food and non-alcoholic beverages,2020,64.94,2.5
+LV,Latvia,CP01,Food and non-alcoholic beverages,2021,66.38,2.2
+LV,Latvia,CP01,Food and non-alcoholic beverages,2022,80.79,21.7
+LV,Latvia,CP01,Food and non-alcoholic beverages,2023,91.51,13.3
+LV,Latvia,CP01,Food and non-alcoholic beverages,2024,94.1,2.8
+LV,Latvia,CP01,Food and non-alcoholic beverages,2025,100.0,6.3
+LV,Latvia,CP011,Food,2016,58.09,1.2
+LV,Latvia,CP011,Food,2017,61.57,6.0
+LV,Latvia,CP011,Food,2018,62.06,0.8
+LV,Latvia,CP011,Food,2019,64.08,3.2
+LV,Latvia,CP011,Food,2020,65.76,2.6
+LV,Latvia,CP011,Food,2021,67.44,2.5
+LV,Latvia,CP011,Food,2022,82.37,22.1
+LV,Latvia,CP011,Food,2023,92.93,12.8
+LV,Latvia,CP011,Food,2024,95.24,2.5
+LV,Latvia,CP011,Food,2025,100.0,5.0
+LV,Latvia,CP0111,Cereals and cereal products (ND),2016,56.98,1.0
+LV,Latvia,CP0111,Cereals and cereal products (ND),2017,57.81,1.5
+LV,Latvia,CP0111,Cereals and cereal products (ND),2018,58.63,1.4
+LV,Latvia,CP0111,Cereals and cereal products (ND),2019,62.34,6.3
+LV,Latvia,CP0111,Cereals and cereal products (ND),2020,64.02,2.7
+LV,Latvia,CP0111,Cereals and cereal products (ND),2021,65.64,2.5
+LV,Latvia,CP0111,Cereals and cereal products (ND),2022,82.73,26.0
+LV,Latvia,CP0111,Cereals and cereal products (ND),2023,97.08,17.4
+LV,Latvia,CP0111,Cereals and cereal products (ND),2024,98.0,0.9
+LV,Latvia,CP0111,Cereals and cereal products (ND),2025,100.0,2.0
+LV,Latvia,CP01111,Cereals (ND),2016,56.78,6.2
+LV,Latvia,CP01111,Cereals (ND),2017,57.61,1.5
+LV,Latvia,CP01111,Cereals (ND),2018,54.4,-5.6
+LV,Latvia,CP01111,Cereals (ND),2019,56.42,3.7
+LV,Latvia,CP01111,Cereals (ND),2020,61.73,9.4
+LV,Latvia,CP01111,Cereals (ND),2021,70.7,14.5
+LV,Latvia,CP01111,Cereals (ND),2022,102.19,44.5
+LV,Latvia,CP01111,Cereals (ND),2023,106.88,4.6
+LV,Latvia,CP01111,Cereals (ND),2024,101.46,-5.1
+LV,Latvia,CP01111,Cereals (ND),2025,100.0,-1.4
+LV,Latvia,TOTAL,Total,2016,66.36,0.1
+LV,Latvia,TOTAL,Total,2017,68.28,2.9
+LV,Latvia,TOTAL,Total,2018,70.02,2.6
+LV,Latvia,TOTAL,Total,2019,71.95,2.7
+LV,Latvia,TOTAL,Total,2020,72.0,0.1
+LV,Latvia,TOTAL,Total,2021,74.34,3.2
+LV,Latvia,TOTAL,Total,2022,87.15,17.2
+LV,Latvia,TOTAL,Total,2023,95.05,9.1
+LV,Latvia,TOTAL,Total,2024,96.33,1.3
+LV,Latvia,TOTAL,Total,2025,100.0,3.8
+MT,Malta,CP01,Food and non-alcoholic beverages,2016,66.55,1.9
+MT,Malta,CP01,Food and non-alcoholic beverages,2017,68.28,2.6
+MT,Malta,CP01,Food and non-alcoholic beverages,2018,69.74,2.1
+MT,Malta,CP01,Food and non-alcoholic beverages,2019,71.88,3.1
+MT,Malta,CP01,Food and non-alcoholic beverages,2020,73.62,2.4
+MT,Malta,CP01,Food and non-alcoholic beverages,2021,75.26,2.2
+MT,Malta,CP01,Food and non-alcoholic beverages,2022,83.42,10.8
+MT,Malta,CP01,Food and non-alcoholic beverages,2023,92.3,10.6
+MT,Malta,CP01,Food and non-alcoholic beverages,2024,96.64,4.7
+MT,Malta,CP01,Food and non-alcoholic beverages,2025,100.0,3.5
+MT,Malta,CP011,Food,2016,65.56,1.8
+MT,Malta,CP011,Food,2017,67.19,2.5
+MT,Malta,CP011,Food,2018,68.74,2.3
+MT,Malta,CP011,Food,2019,70.93,3.2
+MT,Malta,CP011,Food,2020,72.65,2.4
+MT,Malta,CP011,Food,2021,74.51,2.6
+MT,Malta,CP011,Food,2022,83.18,11.6
+MT,Malta,CP011,Food,2023,92.33,11.0
+MT,Malta,CP011,Food,2024,97.02,5.1
+MT,Malta,CP011,Food,2025,100.0,3.1
+MT,Malta,CP0111,Cereals and cereal products (ND),2016,66.58,1.5
+MT,Malta,CP0111,Cereals and cereal products (ND),2017,67.77,1.8
+MT,Malta,CP0111,Cereals and cereal products (ND),2018,70.57,4.1
+MT,Malta,CP0111,Cereals and cereal products (ND),2019,73.86,4.7
+MT,Malta,CP0111,Cereals and cereal products (ND),2020,75.78,2.6
+MT,Malta,CP0111,Cereals and cereal products (ND),2021,76.72,1.2
+MT,Malta,CP0111,Cereals and cereal products (ND),2022,86.11,12.2
+MT,Malta,CP0111,Cereals and cereal products (ND),2023,95.28,10.7
+MT,Malta,CP0111,Cereals and cereal products (ND),2024,98.89,3.8
+MT,Malta,CP0111,Cereals and cereal products (ND),2025,100.0,1.1
+MT,Malta,CP01111,Cereals (ND),2016,70.04,4.8
+MT,Malta,CP01111,Cereals (ND),2017,71.09,1.5
+MT,Malta,CP01111,Cereals (ND),2018,71.31,0.3
+MT,Malta,CP01111,Cereals (ND),2019,72.39,1.5
+MT,Malta,CP01111,Cereals (ND),2020,74.74,3.2
+MT,Malta,CP01111,Cereals (ND),2021,75.57,1.1
+MT,Malta,CP01111,Cereals (ND),2022,80.95,7.1
+MT,Malta,CP01111,Cereals (ND),2023,97.6,20.6
+MT,Malta,CP01111,Cereals (ND),2024,104.22,6.8
+MT,Malta,CP01111,Cereals (ND),2025,100.0,-4.0
+MT,Malta,TOTAL,Total,2016,80.15,0.9
+MT,Malta,TOTAL,Total,2017,81.16,1.3
+MT,Malta,TOTAL,Total,2018,82.57,1.7
+MT,Malta,TOTAL,Total,2019,83.83,1.5
+MT,Malta,TOTAL,Total,2020,84.49,0.8
+MT,Malta,TOTAL,Total,2021,85.08,0.7
+MT,Malta,TOTAL,Total,2022,90.3,6.1
+MT,Malta,TOTAL,Total,2023,95.32,5.6
+MT,Malta,TOTAL,Total,2024,97.65,2.4
+MT,Malta,TOTAL,Total,2025,100.0,2.4
+NL,Netherlands,CP01,Food and non-alcoholic beverages,2016,69.72,0.9
+NL,Netherlands,CP01,Food and non-alcoholic beverages,2017,71.57,2.6
+NL,Netherlands,CP01,Food and non-alcoholic beverages,2018,72.13,0.8
+NL,Netherlands,CP01,Food and non-alcoholic beverages,2019,75.03,4.0
+NL,Netherlands,CP01,Food and non-alcoholic beverages,2020,76.44,1.9
+NL,Netherlands,CP01,Food and non-alcoholic beverages,2021,76.29,-0.2
+NL,Netherlands,CP01,Food and non-alcoholic beverages,2022,84.48,10.7
+NL,Netherlands,CP01,Food and non-alcoholic beverages,2023,94.51,11.9
+NL,Netherlands,CP01,Food and non-alcoholic beverages,2024,96.12,1.7
+NL,Netherlands,CP01,Food and non-alcoholic beverages,2025,100.0,4.0
+NL,Netherlands,CP011,Food,2016,70.05,0.8
+NL,Netherlands,CP011,Food,2017,71.96,2.7
+NL,Netherlands,CP011,Food,2018,72.58,0.9
+NL,Netherlands,CP011,Food,2019,75.65,4.2
+NL,Netherlands,CP011,Food,2020,77.13,2.0
+NL,Netherlands,CP011,Food,2021,76.99,-0.2
+NL,Netherlands,CP011,Food,2022,85.29,10.8
+NL,Netherlands,CP011,Food,2023,95.63,12.1
+NL,Netherlands,CP011,Food,2024,96.64,1.1
+NL,Netherlands,CP011,Food,2025,100.0,3.5
+NL,Netherlands,CP0111,Cereals and cereal products (ND),2016,73.54,0.1
+NL,Netherlands,CP0111,Cereals and cereal products (ND),2017,74.03,0.7
+NL,Netherlands,CP0111,Cereals and cereal products (ND),2018,73.56,-0.6
+NL,Netherlands,CP0111,Cereals and cereal products (ND),2019,76.6,4.1
+NL,Netherlands,CP0111,Cereals and cereal products (ND),2020,76.97,0.5
+NL,Netherlands,CP0111,Cereals and cereal products (ND),2021,77.06,0.1
+NL,Netherlands,CP0111,Cereals and cereal products (ND),2022,83.74,8.7
+NL,Netherlands,CP0111,Cereals and cereal products (ND),2023,97.02,15.9
+NL,Netherlands,CP0111,Cereals and cereal products (ND),2024,97.98,1.0
+NL,Netherlands,CP0111,Cereals and cereal products (ND),2025,100.0,2.1
+NL,Netherlands,CP01111,Cereals (ND),2016,77.62,-2.3
+NL,Netherlands,CP01111,Cereals (ND),2017,80.99,4.3
+NL,Netherlands,CP01111,Cereals (ND),2018,78.81,-2.7
+NL,Netherlands,CP01111,Cereals (ND),2019,81.3,3.2
+NL,Netherlands,CP01111,Cereals (ND),2020,82.66,1.7
+NL,Netherlands,CP01111,Cereals (ND),2021,81.75,-1.1
+NL,Netherlands,CP01111,Cereals (ND),2022,89.43,9.4
+NL,Netherlands,CP01111,Cereals (ND),2023,103.18,15.4
+NL,Netherlands,CP01111,Cereals (ND),2024,101.87,-1.3
+NL,Netherlands,CP01111,Cereals (ND),2025,100.0,-1.8
+NL,Netherlands,TOTAL,Total,2016,73.68,0.1
+NL,Netherlands,TOTAL,Total,2017,74.64,1.3
+NL,Netherlands,TOTAL,Total,2018,75.83,1.6
+NL,Netherlands,TOTAL,Total,2019,77.86,2.7
+NL,Netherlands,TOTAL,Total,2020,78.73,1.1
+NL,Netherlands,TOTAL,Total,2021,80.95,2.8
+NL,Netherlands,TOTAL,Total,2022,90.37,11.6
+NL,Netherlands,TOTAL,Total,2023,94.07,4.1
+NL,Netherlands,TOTAL,Total,2024,97.1,3.2
+NL,Netherlands,TOTAL,Total,2025,100.0,3.0
+NO,Norway,CP01,Food and non-alcoholic beverages,2016,73.91,2.8
+NO,Norway,CP01,Food and non-alcoholic beverages,2017,73.73,-0.2
+NO,Norway,CP01,Food and non-alcoholic beverages,2018,75.56,2.5
+NO,Norway,CP01,Food and non-alcoholic beverages,2019,76.36,1.1
+NO,Norway,CP01,Food and non-alcoholic beverages,2020,78.79,3.2
+NO,Norway,CP01,Food and non-alcoholic beverages,2021,77.12,-2.1
+NO,Norway,CP01,Food and non-alcoholic beverages,2022,82.11,6.5
+NO,Norway,CP01,Food and non-alcoholic beverages,2023,90.01,9.6
+NO,Norway,CP01,Food and non-alcoholic beverages,2024,94.75,5.3
+NO,Norway,CP01,Food and non-alcoholic beverages,2025,100.0,5.5
+NO,Norway,CP011,Food,2016,73.12,2.8
+NO,Norway,CP011,Food,2017,72.79,-0.4
+NO,Norway,CP011,Food,2018,74.55,2.4
+NO,Norway,CP011,Food,2019,75.36,1.1
+NO,Norway,CP011,Food,2020,78.02,3.5
+NO,Norway,CP011,Food,2021,77.08,-1.2
+NO,Norway,CP011,Food,2022,82.23,6.7
+NO,Norway,CP011,Food,2023,90.31,9.8
+NO,Norway,CP011,Food,2024,95.04,5.2
+NO,Norway,CP011,Food,2025,100.0,5.2
+NO,Norway,CP0111,Cereals and cereal products (ND),2016,72.78,2.6
+NO,Norway,CP0111,Cereals and cereal products (ND),2017,72.7,-0.1
+NO,Norway,CP0111,Cereals and cereal products (ND),2018,73.87,1.6
+NO,Norway,CP0111,Cereals and cereal products (ND),2019,74.88,1.4
+NO,Norway,CP0111,Cereals and cereal products (ND),2020,76.96,2.8
+NO,Norway,CP0111,Cereals and cereal products (ND),2021,77.02,0.1
+NO,Norway,CP0111,Cereals and cereal products (ND),2022,82.58,7.2
+NO,Norway,CP0111,Cereals and cereal products (ND),2023,91.77,11.1
+NO,Norway,CP0111,Cereals and cereal products (ND),2024,96.55,5.2
+NO,Norway,CP0111,Cereals and cereal products (ND),2025,100.0,3.6
+NO,Norway,CP01111,Cereals (ND),2016,71.81,
+NO,Norway,CP01111,Cereals (ND),2017,71.07,-1.0
+NO,Norway,CP01111,Cereals (ND),2018,73.16,2.9
+NO,Norway,CP01111,Cereals (ND),2019,74.94,2.4
+NO,Norway,CP01111,Cereals (ND),2020,76.58,2.2
+NO,Norway,CP01111,Cereals (ND),2021,74.81,-2.3
+NO,Norway,CP01111,Cereals (ND),2022,78.31,4.7
+NO,Norway,CP01111,Cereals (ND),2023,84.36,7.7
+NO,Norway,CP01111,Cereals (ND),2024,92.42,9.6
+NO,Norway,CP01111,Cereals (ND),2025,100.0,8.2
+NO,Norway,TOTAL,Total,2016,74.66,3.9
+NO,Norway,TOTAL,Total,2017,76.06,1.9
+NO,Norway,TOTAL,Total,2018,78.36,3.0
+NO,Norway,TOTAL,Total,2019,80.13,2.3
+NO,Norway,TOTAL,Total,2020,81.05,1.2
+NO,Norway,TOTAL,Total,2021,84.19,3.9
+NO,Norway,TOTAL,Total,2022,89.45,6.2
+NO,Norway,TOTAL,Total,2023,94.59,5.7
+NO,Norway,TOTAL,Total,2024,97.25,2.8
+NO,Norway,TOTAL,Total,2025,100.0,2.8
+PL,Poland,CP01,Food and non-alcoholic beverages,2016,58.15,1.0
+PL,Poland,CP01,Food and non-alcoholic beverages,2017,60.35,3.8
+PL,Poland,CP01,Food and non-alcoholic beverages,2018,61.67,2.2
+PL,Poland,CP01,Food and non-alcoholic beverages,2019,64.72,4.9
+PL,Poland,CP01,Food and non-alcoholic beverages,2020,67.57,4.4
+PL,Poland,CP01,Food and non-alcoholic beverages,2021,69.59,3.0
+PL,Poland,CP01,Food and non-alcoholic beverages,2022,79.66,14.5
+PL,Poland,CP01,Food and non-alcoholic beverages,2023,92.37,16.0
+PL,Poland,CP01,Food and non-alcoholic beverages,2024,95.64,3.5
+PL,Poland,CP01,Food and non-alcoholic beverages,2025,100.0,4.6
+PL,Poland,CP011,Food,2016,57.84,1.1
+PL,Poland,CP011,Food,2017,60.22,4.1
+PL,Poland,CP011,Food,2018,61.59,2.3
+PL,Poland,CP011,Food,2019,64.88,5.3
+PL,Poland,CP011,Food,2020,67.9,4.7
+PL,Poland,CP011,Food,2021,69.6,2.5
+PL,Poland,CP011,Food,2022,80.07,15.0
+PL,Poland,CP011,Food,2023,92.85,16.0
+PL,Poland,CP011,Food,2024,95.8,3.2
+PL,Poland,CP011,Food,2025,100.0,4.4
+PL,Poland,CP0111,Cereals and cereal products (ND),2016,53.43,0.5
+PL,Poland,CP0111,Cereals and cereal products (ND),2017,54.58,2.2
+PL,Poland,CP0111,Cereals and cereal products (ND),2018,56.78,4.0
+PL,Poland,CP0111,Cereals and cereal products (ND),2019,60.34,6.3
+PL,Poland,CP0111,Cereals and cereal products (ND),2020,63.55,5.3
+PL,Poland,CP0111,Cereals and cereal products (ND),2021,66.29,4.3
+PL,Poland,CP0111,Cereals and cereal products (ND),2022,78.42,18.3
+PL,Poland,CP0111,Cereals and cereal products (ND),2023,91.75,17.0
+PL,Poland,CP0111,Cereals and cereal products (ND),2024,96.43,5.1
+PL,Poland,CP0111,Cereals and cereal products (ND),2025,100.0,3.7
+PL,Poland,CP01111,Cereals (ND),2016,60.86,0.2
+PL,Poland,CP01111,Cereals (ND),2017,61.48,1.0
+PL,Poland,CP01111,Cereals (ND),2018,62.51,1.7
+PL,Poland,CP01111,Cereals (ND),2019,65.91,5.4
+PL,Poland,CP01111,Cereals (ND),2020,70.14,6.4
+PL,Poland,CP01111,Cereals (ND),2021,73.93,5.4
+PL,Poland,CP01111,Cereals (ND),2022,92.55,25.2
+PL,Poland,CP01111,Cereals (ND),2023,103.51,11.8
+PL,Poland,CP01111,Cereals (ND),2024,100.1,-3.3
+PL,Poland,CP01111,Cereals (ND),2025,100.0,-0.1
+PL,Poland,TOTAL,Total,2016,64.95,-0.2
+PL,Poland,TOTAL,Total,2017,66.0,1.6
+PL,Poland,TOTAL,Total,2018,66.77,1.2
+PL,Poland,TOTAL,Total,2019,68.21,2.2
+PL,Poland,TOTAL,Total,2020,70.69,3.6
+PL,Poland,TOTAL,Total,2021,74.39,5.2
+PL,Poland,TOTAL,Total,2022,84.21,13.2
+PL,Poland,TOTAL,Total,2023,93.34,10.8
+PL,Poland,TOTAL,Total,2024,96.76,3.7
+PL,Poland,TOTAL,Total,2025,100.0,3.3
+PT,Portugal,CP01,Food and non-alcoholic beverages,2016,72.41,0.5
+PT,Portugal,CP01,Food and non-alcoholic beverages,2017,73.52,1.5
+PT,Portugal,CP01,Food and non-alcoholic beverages,2018,74.07,0.7
+PT,Portugal,CP01,Food and non-alcoholic beverages,2019,74.31,0.3
+PT,Portugal,CP01,Food and non-alcoholic beverages,2020,75.85,2.1
+PT,Portugal,CP01,Food and non-alcoholic beverages,2021,76.4,0.7
+PT,Portugal,CP01,Food and non-alcoholic beverages,2022,86.33,13.0
+PT,Portugal,CP01,Food and non-alcoholic beverages,2023,94.99,10.0
+PT,Portugal,CP01,Food and non-alcoholic beverages,2024,97.22,2.3
+PT,Portugal,CP01,Food and non-alcoholic beverages,2025,100.0,2.9
+PT,Portugal,CP011,Food,2016,72.31,0.5
+PT,Portugal,CP011,Food,2017,73.18,1.2
+PT,Portugal,CP011,Food,2018,73.75,0.8
+PT,Portugal,CP011,Food,2019,73.95,0.3
+PT,Portugal,CP011,Food,2020,75.56,2.2
+PT,Portugal,CP011,Food,2021,76.18,0.8
+PT,Portugal,CP011,Food,2022,86.4,13.4
+PT,Portugal,CP011,Food,2023,95.02,10.0
+PT,Portugal,CP011,Food,2024,97.27,2.4
+PT,Portugal,CP011,Food,2025,100.0,2.8
+PT,Portugal,CP0111,Cereals and cereal products (ND),2016,73.2,-1.0
+PT,Portugal,CP0111,Cereals and cereal products (ND),2017,73.21,0.0
+PT,Portugal,CP0111,Cereals and cereal products (ND),2018,74.2,1.3
+PT,Portugal,CP0111,Cereals and cereal products (ND),2019,74.8,0.8
+PT,Portugal,CP0111,Cereals and cereal products (ND),2020,75.53,1.0
+PT,Portugal,CP0111,Cereals and cereal products (ND),2021,75.74,0.3
+PT,Portugal,CP0111,Cereals and cereal products (ND),2022,86.39,14.1
+PT,Portugal,CP0111,Cereals and cereal products (ND),2023,94.73,9.7
+PT,Portugal,CP0111,Cereals and cereal products (ND),2024,97.57,3.0
+PT,Portugal,CP0111,Cereals and cereal products (ND),2025,100.0,2.5
+PT,Portugal,CP01111,Cereals (ND),2016,65.37,-2.1
+PT,Portugal,CP01111,Cereals (ND),2017,66.27,1.4
+PT,Portugal,CP01111,Cereals (ND),2018,66.73,0.7
+PT,Portugal,CP01111,Cereals (ND),2019,67.79,1.6
+PT,Portugal,CP01111,Cereals (ND),2020,71.11,4.9
+PT,Portugal,CP01111,Cereals (ND),2021,71.1,0.0
+PT,Portugal,CP01111,Cereals (ND),2022,83.54,17.5
+PT,Portugal,CP01111,Cereals (ND),2023,102.52,22.7
+PT,Portugal,CP01111,Cereals (ND),2024,103.95,1.4
+PT,Portugal,CP01111,Cereals (ND),2025,100.0,-3.8
+PT,Portugal,TOTAL,Total,2016,80.62,0.6
+PT,Portugal,TOTAL,Total,2017,81.87,1.6
+PT,Portugal,TOTAL,Total,2018,82.83,1.2
+PT,Portugal,TOTAL,Total,2019,83.07,0.3
+PT,Portugal,TOTAL,Total,2020,82.97,-0.1
+PT,Portugal,TOTAL,Total,2021,83.76,0.9
+PT,Portugal,TOTAL,Total,2022,90.54,8.1
+PT,Portugal,TOTAL,Total,2023,95.31,5.3
+PT,Portugal,TOTAL,Total,2024,97.85,2.7
+PT,Portugal,TOTAL,Total,2025,100.0,2.2
+RO,Romania,CP01,Food and non-alcoholic beverages,2016,56.16,-2.4
+RO,Romania,CP01,Food and non-alcoholic beverages,2017,57.61,2.6
+RO,Romania,CP01,Food and non-alcoholic beverages,2018,59.93,4.0
+RO,Romania,CP01,Food and non-alcoholic beverages,2019,63.31,5.6
+RO,Romania,CP01,Food and non-alcoholic beverages,2020,66.33,4.8
+RO,Romania,CP01,Food and non-alcoholic beverages,2021,68.19,2.8
+RO,Romania,CP01,Food and non-alcoholic beverages,2022,79.36,16.4
+RO,Romania,CP01,Food and non-alcoholic beverages,2023,90.97,14.6
+RO,Romania,CP01,Food and non-alcoholic beverages,2024,93.6,2.9
+RO,Romania,CP01,Food and non-alcoholic beverages,2025,100.0,6.8
+RO,Romania,CP011,Food,2016,56.09,-2.4
+RO,Romania,CP011,Food,2017,57.57,2.6
+RO,Romania,CP011,Food,2018,59.95,4.1
+RO,Romania,CP011,Food,2019,63.42,5.8
+RO,Romania,CP011,Food,2020,66.49,4.8
+RO,Romania,CP011,Food,2021,68.35,2.8
+RO,Romania,CP011,Food,2022,79.73,16.6
+RO,Romania,CP011,Food,2023,91.34,14.6
+RO,Romania,CP011,Food,2024,93.76,2.7
+RO,Romania,CP011,Food,2025,100.0,6.7
+RO,Romania,CP0111,Cereals and cereal products (ND),2016,57.47,-0.5
+RO,Romania,CP0111,Cereals and cereal products (ND),2017,58.14,1.2
+RO,Romania,CP0111,Cereals and cereal products (ND),2018,60.25,3.6
+RO,Romania,CP0111,Cereals and cereal products (ND),2019,63.04,4.6
+RO,Romania,CP0111,Cereals and cereal products (ND),2020,65.89,4.5
+RO,Romania,CP0111,Cereals and cereal products (ND),2021,69.6,5.6
+RO,Romania,CP0111,Cereals and cereal products (ND),2022,84.62,21.6
+RO,Romania,CP0111,Cereals and cereal products (ND),2023,95.04,12.3
+RO,Romania,CP0111,Cereals and cereal products (ND),2024,94.29,-0.8
+RO,Romania,CP0111,Cereals and cereal products (ND),2025,100.0,6.1
+RO,Romania,CP01111,Cereals (ND),2016,64.63,-2.3
+RO,Romania,CP01111,Cereals (ND),2017,65.46,1.3
+RO,Romania,CP01111,Cereals (ND),2018,67.88,3.7
+RO,Romania,CP01111,Cereals (ND),2019,70.95,4.5
+RO,Romania,CP01111,Cereals (ND),2020,74.78,5.4
+RO,Romania,CP01111,Cereals (ND),2021,77.25,3.3
+RO,Romania,CP01111,Cereals (ND),2022,88.55,14.6
+RO,Romania,CP01111,Cereals (ND),2023,100.17,13.1
+RO,Romania,CP01111,Cereals (ND),2024,96.79,-3.4
+RO,Romania,CP01111,Cereals (ND),2025,100.0,3.3
+RO,Romania,TOTAL,Total,2016,61.81,-1.1
+RO,Romania,TOTAL,Total,2017,62.48,1.1
+RO,Romania,TOTAL,Total,2018,65.03,4.1
+RO,Romania,TOTAL,Total,2019,67.57,3.9
+RO,Romania,TOTAL,Total,2020,69.14,2.3
+RO,Romania,TOTAL,Total,2021,71.98,4.1
+RO,Romania,TOTAL,Total,2022,80.63,12.0
+RO,Romania,TOTAL,Total,2023,88.49,9.7
+RO,Romania,TOTAL,Total,2024,93.66,5.8
+RO,Romania,TOTAL,Total,2025,100.0,6.8
+SE,Sweden,CP01,Food and non-alcoholic beverages,2016,68.05,1.1
+SE,Sweden,CP01,Food and non-alcoholic beverages,2017,69.53,2.2
+SE,Sweden,CP01,Food and non-alcoholic beverages,2018,71.24,2.5
+SE,Sweden,CP01,Food and non-alcoholic beverages,2019,73.28,2.9
+SE,Sweden,CP01,Food and non-alcoholic beverages,2020,74.81,2.1
+SE,Sweden,CP01,Food and non-alcoholic beverages,2021,75.2,0.5
+SE,Sweden,CP01,Food and non-alcoholic beverages,2022,83.92,11.6
+SE,Sweden,CP01,Food and non-alcoholic beverages,2023,94.6,12.7
+SE,Sweden,CP01,Food and non-alcoholic beverages,2024,95.94,1.4
+SE,Sweden,CP01,Food and non-alcoholic beverages,2025,100.0,4.2
+SE,Sweden,CP011,Food,2016,68.85,1.3
+SE,Sweden,CP011,Food,2017,70.23,2.0
+SE,Sweden,CP011,Food,2018,72.11,2.7
+SE,Sweden,CP011,Food,2019,74.22,2.9
+SE,Sweden,CP011,Food,2020,75.68,2.0
+SE,Sweden,CP011,Food,2021,75.94,0.3
+SE,Sweden,CP011,Food,2022,84.73,11.6
+SE,Sweden,CP011,Food,2023,95.79,13.1
+SE,Sweden,CP011,Food,2024,96.84,1.1
+SE,Sweden,CP011,Food,2025,100.0,3.3
+SE,Sweden,CP0111,Cereals and cereal products (ND),2016,73.34,1.0
+SE,Sweden,CP0111,Cereals and cereal products (ND),2017,73.44,0.1
+SE,Sweden,CP0111,Cereals and cereal products (ND),2018,74.26,1.1
+SE,Sweden,CP0111,Cereals and cereal products (ND),2019,77.68,4.6
+SE,Sweden,CP0111,Cereals and cereal products (ND),2020,78.55,1.1
+SE,Sweden,CP0111,Cereals and cereal products (ND),2021,79.67,1.4
+SE,Sweden,CP0111,Cereals and cereal products (ND),2022,89.46,12.3
+SE,Sweden,CP0111,Cereals and cereal products (ND),2023,100.67,12.5
+SE,Sweden,CP0111,Cereals and cereal products (ND),2024,100.17,-0.5
+SE,Sweden,CP0111,Cereals and cereal products (ND),2025,100.0,-0.2
+SE,Sweden,CP01111,Cereals (ND),2016,69.18,0.6
+SE,Sweden,CP01111,Cereals (ND),2017,69.11,-0.1
+SE,Sweden,CP01111,Cereals (ND),2018,70.01,1.3
+SE,Sweden,CP01111,Cereals (ND),2019,75.34,7.6
+SE,Sweden,CP01111,Cereals (ND),2020,76.11,1.0
+SE,Sweden,CP01111,Cereals (ND),2021,76.42,0.4
+SE,Sweden,CP01111,Cereals (ND),2022,86.82,13.6
+SE,Sweden,CP01111,Cereals (ND),2023,97.8,12.7
+SE,Sweden,CP01111,Cereals (ND),2024,101.86,4.2
+SE,Sweden,CP01111,Cereals (ND),2025,100.0,-1.8
+SE,Sweden,TOTAL,Total,2016,76.42,1.1
+SE,Sweden,TOTAL,Total,2017,77.84,1.9
+SE,Sweden,TOTAL,Total,2018,79.43,2.0
+SE,Sweden,TOTAL,Total,2019,80.79,1.7
+SE,Sweden,TOTAL,Total,2020,81.32,0.7
+SE,Sweden,TOTAL,Total,2021,83.48,2.7
+SE,Sweden,TOTAL,Total,2022,90.21,8.1
+SE,Sweden,TOTAL,Total,2023,95.54,5.9
+SE,Sweden,TOTAL,Total,2024,97.45,2.0
+SE,Sweden,TOTAL,Total,2025,100.0,2.6
+SI,Slovenia,CP01,Food and non-alcoholic beverages,2016,67.56,0.7
+SI,Slovenia,CP01,Food and non-alcoholic beverages,2017,69.0,2.1
+SI,Slovenia,CP01,Food and non-alcoholic beverages,2018,70.77,2.6
+SI,Slovenia,CP01,Food and non-alcoholic beverages,2019,72.0,1.7
+SI,Slovenia,CP01,Food and non-alcoholic beverages,2020,74.17,3.0
+SI,Slovenia,CP01,Food and non-alcoholic beverages,2021,74.42,0.3
+SI,Slovenia,CP01,Food and non-alcoholic beverages,2022,83.47,12.2
+SI,Slovenia,CP01,Food and non-alcoholic beverages,2023,93.9,12.5
+SI,Slovenia,CP01,Food and non-alcoholic beverages,2024,94.98,1.2
+SI,Slovenia,CP01,Food and non-alcoholic beverages,2025,100.0,5.3
+SI,Slovenia,CP011,Food,2016,67.92,0.7
+SI,Slovenia,CP011,Food,2017,69.47,2.3
+SI,Slovenia,CP011,Food,2018,71.35,2.7
+SI,Slovenia,CP011,Food,2019,72.62,1.8
+SI,Slovenia,CP011,Food,2020,74.93,3.2
+SI,Slovenia,CP011,Food,2021,75.16,0.3
+SI,Slovenia,CP011,Food,2022,84.53,12.5
+SI,Slovenia,CP011,Food,2023,94.87,12.2
+SI,Slovenia,CP011,Food,2024,95.73,0.9
+SI,Slovenia,CP011,Food,2025,100.0,4.5
+SI,Slovenia,CP0111,Cereals and cereal products (ND),2016,72.96,1.2
+SI,Slovenia,CP0111,Cereals and cereal products (ND),2017,72.56,-0.5
+SI,Slovenia,CP0111,Cereals and cereal products (ND),2018,73.37,1.1
+SI,Slovenia,CP0111,Cereals and cereal products (ND),2019,74.61,1.7
+SI,Slovenia,CP0111,Cereals and cereal products (ND),2020,75.63,1.4
+SI,Slovenia,CP0111,Cereals and cereal products (ND),2021,76.48,1.1
+SI,Slovenia,CP0111,Cereals and cereal products (ND),2022,87.74,14.7
+SI,Slovenia,CP0111,Cereals and cereal products (ND),2023,98.95,12.8
+SI,Slovenia,CP0111,Cereals and cereal products (ND),2024,98.16,-0.8
+SI,Slovenia,CP0111,Cereals and cereal products (ND),2025,100.0,1.9
+SI,Slovenia,CP01111,Cereals (ND),2016,77.02,-0.6
+SI,Slovenia,CP01111,Cereals (ND),2017,76.3,-0.9
+SI,Slovenia,CP01111,Cereals (ND),2018,76.31,0.0
+SI,Slovenia,CP01111,Cereals (ND),2019,78.36,2.7
+SI,Slovenia,CP01111,Cereals (ND),2020,80.7,3.0
+SI,Slovenia,CP01111,Cereals (ND),2021,80.27,-0.5
+SI,Slovenia,CP01111,Cereals (ND),2022,87.84,9.4
+SI,Slovenia,CP01111,Cereals (ND),2023,99.68,13.5
+SI,Slovenia,CP01111,Cereals (ND),2024,100.5,0.8
+SI,Slovenia,CP01111,Cereals (ND),2025,100.0,-0.5
+SI,Slovenia,TOTAL,Total,2016,76.19,-0.2
+SI,Slovenia,TOTAL,Total,2017,77.38,1.6
+SI,Slovenia,TOTAL,Total,2018,78.88,1.9
+SI,Slovenia,TOTAL,Total,2019,80.21,1.7
+SI,Slovenia,TOTAL,Total,2020,79.99,-0.3
+SI,Slovenia,TOTAL,Total,2021,81.63,2.0
+SI,Slovenia,TOTAL,Total,2022,89.24,9.3
+SI,Slovenia,TOTAL,Total,2023,95.68,7.2
+SI,Slovenia,TOTAL,Total,2024,97.58,2.0
+SI,Slovenia,TOTAL,Total,2025,100.0,2.5
+SK,Slovakia,CP01,Food and non-alcoholic beverages,2016,58.01,-2.7
+SK,Slovakia,CP01,Food and non-alcoholic beverages,2017,60.3,4.0
+SK,Slovakia,CP01,Food and non-alcoholic beverages,2018,62.66,3.9
+SK,Slovakia,CP01,Food and non-alcoholic beverages,2019,65.16,4.0
+SK,Slovakia,CP01,Food and non-alcoholic beverages,2020,66.8,2.5
+SK,Slovakia,CP01,Food and non-alcoholic beverages,2021,68.02,1.8
+SK,Slovakia,CP01,Food and non-alcoholic beverages,2022,80.7,18.6
+SK,Slovakia,CP01,Food and non-alcoholic beverages,2023,94.66,17.3
+SK,Slovakia,CP01,Food and non-alcoholic beverages,2024,97.0,2.5
+SK,Slovakia,CP01,Food and non-alcoholic beverages,2025,100.0,3.1
+SK,Slovakia,CP011,Food,2016,57.64,-2.9
+SK,Slovakia,CP011,Food,2017,60.07,4.2
+SK,Slovakia,CP011,Food,2018,62.62,4.2
+SK,Slovakia,CP011,Food,2019,65.34,4.4
+SK,Slovakia,CP011,Food,2020,67.16,2.8
+SK,Slovakia,CP011,Food,2021,68.43,1.9
+SK,Slovakia,CP011,Food,2022,81.62,19.3
+SK,Slovakia,CP011,Food,2023,95.94,17.5
+SK,Slovakia,CP011,Food,2024,98.29,2.5
+SK,Slovakia,CP011,Food,2025,100.0,1.7
+SK,Slovakia,CP0111,Cereals and cereal products (ND),2016,56.87,-2.4
+SK,Slovakia,CP0111,Cereals and cereal products (ND),2017,57.69,1.4
+SK,Slovakia,CP0111,Cereals and cereal products (ND),2018,59.95,3.9
+SK,Slovakia,CP0111,Cereals and cereal products (ND),2019,63.83,6.5
+SK,Slovakia,CP0111,Cereals and cereal products (ND),2020,64.83,1.6
+SK,Slovakia,CP0111,Cereals and cereal products (ND),2021,66.57,2.7
+SK,Slovakia,CP0111,Cereals and cereal products (ND),2022,80.33,20.7
+SK,Slovakia,CP0111,Cereals and cereal products (ND),2023,95.05,18.3
+SK,Slovakia,CP0111,Cereals and cereal products (ND),2024,98.84,4.0
+SK,Slovakia,CP0111,Cereals and cereal products (ND),2025,100.0,1.2
+SK,Slovakia,CP01111,Cereals (ND),2016,61.76,0.5
+SK,Slovakia,CP01111,Cereals (ND),2017,60.14,-2.6
+SK,Slovakia,CP01111,Cereals (ND),2018,58.32,-3.0
+SK,Slovakia,CP01111,Cereals (ND),2019,66.09,13.3
+SK,Slovakia,CP01111,Cereals (ND),2020,68.92,4.3
+SK,Slovakia,CP01111,Cereals (ND),2021,69.6,1.0
+SK,Slovakia,CP01111,Cereals (ND),2022,84.38,21.2
+SK,Slovakia,CP01111,Cereals (ND),2023,98.39,16.6
+SK,Slovakia,CP01111,Cereals (ND),2024,99.96,1.6
+SK,Slovakia,CP01111,Cereals (ND),2025,100.0,0.0
+SK,Slovakia,TOTAL,Total,2016,66.69,-0.5
+SK,Slovakia,TOTAL,Total,2017,67.61,1.4
+SK,Slovakia,TOTAL,Total,2018,69.33,2.5
+SK,Slovakia,TOTAL,Total,2019,71.25,2.8
+SK,Slovakia,TOTAL,Total,2020,72.68,2.0
+SK,Slovakia,TOTAL,Total,2021,74.73,2.8
+SK,Slovakia,TOTAL,Total,2022,83.8,12.1
+SK,Slovakia,TOTAL,Total,2023,93.0,11.0
+SK,Slovakia,TOTAL,Total,2024,95.93,3.2
+SK,Slovakia,TOTAL,Total,2025,100.0,4.2
