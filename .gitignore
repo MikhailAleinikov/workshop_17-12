@@ -55,4 +55,6 @@ data/
 *.gz
 
 # Keep the data folder structure, not its contents
-!data/.gitkeep
+data/**
+!data/**/
+!data/**/.gitkeep
